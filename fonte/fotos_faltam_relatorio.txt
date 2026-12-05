@@ -1,0 +1,6 @@
+Fotografias em falta — resultado
+  cor TopTex ligada                             173
+  cor TopTex sem correspondência                81
+  ficha nova TopTex                             209
+  ficha nova não encontrada TopTex              2
+  foto grande TopTex                            79

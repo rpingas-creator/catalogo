@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" fill="#6b6a3b"/>
+  <!-- t-shirt -->
+  <path d="M196 92 C206 120 230 136 256 136 C282 136 306 120 316 92 L404 128 Q418 134 422 148 L446 228 Q450 244 434 250 L382 266 L382 404 Q382 424 362 424 L150 424 Q130 424 130 404 L130 266 L78 250 Q62 244 66 228 L90 148 Q94 134 108 128 Z" fill="#fbfaf3"/>
+  <!-- etiqueta -->
+  <rect x="200" y="222" width="112" height="112" rx="18" fill="#cfd2a6"/>
+  <circle cx="256" cy="252" r="10" fill="#6b6a3b"/>
+  <rect x="226" y="282" width="60" height="12" rx="6" fill="#6b6a3b"/>
+  <rect x="236" y="304" width="40" height="12" rx="6" fill="#6b6a3b"/>
+</svg>
