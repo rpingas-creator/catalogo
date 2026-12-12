@@ -1,0 +1,43 @@
+name: Fotografias em falta
+on:
+  workflow_dispatch:
+    inputs:
+      marcas:
+        description: "Marcas (vazio = TopTex,Roly,Stamina,TejoBrinde)"
+        required: false
+        default: ""
+      limite:
+        description: "Só os primeiros N artigos (teste). Vazio = todos"
+        required: false
+        default: ""
+      publicar:
+        description: "Publicar o resultado (sim/não)"
+        required: false
+        default: "sim"
+permissions:
+  contents: write
+jobs:
+  faltam:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+      - name: Preparar
+        run: pip install pillow
+      - name: Procurar e guardar
+        env:
+          MARCAS: ${{ github.event.inputs.marcas }}
+          LIMITE: ${{ github.event.inputs.limite }}
+        run: python3 fonte/fotos_faltam.py
+      - name: Reconstruir o catálogo
+        if: github.event.inputs.publicar != 'não'
+        run: python3 fonte/construir.py
+      - name: Publicar
+        if: github.event.inputs.publicar != 'não'
+        run: |
+          git config user.name "catalogo-bot"
+          git config user.email "catalogo-bot@users.noreply.github.com"
+          if [ -z "$(git status --porcelain)" ]; then echo "Nada a publicar"; exit 0; fi
+          git add -A
+          git commit -q -m "Fotografias em falta"
+          for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0; sleep 5; done; exit 1
