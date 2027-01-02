@@ -1,0 +1,36 @@
+name: THClothes packshots
+on:
+  workflow_dispatch:
+    inputs:
+      modo:
+        description: "listar ou guardar"
+        required: false
+        default: "listar"
+permissions:
+  contents: write
+jobs:
+  thc:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - name: Descarregar
+        run: |
+          mkdir -p /tmp/thc && cd /tmp/thc
+          curl -sSL -A "Mozilla/5.0" -o p.zip "https://www.artigospublicitarios.com/download/2026/Packshots/Packshots.zip"
+          ls -la p.zip
+          unzip -q p.zip -d x
+          find x -type f | wc -l
+          find x -type f | sed 's|^x/||' | awk -F/ '{print NF}' | sort | uniq -c
+          find x -type f | sed 's|.*\.||' | sort | uniq -c
+      - name: Guardar
+        if: github.event.inputs.modo == 'guardar'
+        run: |
+          pip install pillow
+          python3 fonte/thc_packshots.py /tmp/thc/x
+          git config user.name "catalogo-bot"
+          git config user.email "catalogo-bot@users.noreply.github.com"
+          if [ -z "$(git status --porcelain)" ]; then echo "Nada a publicar"; exit 0; fi
+          git add -A
+          git commit -q -m "THClothes: fotografias por cor (packshots oficiais)"
+          for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0; sleep 5; done; exit 1

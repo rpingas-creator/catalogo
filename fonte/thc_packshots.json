@@ -1,0 +1,4216 @@
+{
+"Adam": {
+"Abbey Stone": [
+"img/cores/thclothes/adam__abbey-stone.jpg",
+"#c2b49a"
+],
+"Apple Green": [
+"img/cores/thclothes/adam__apple-green.jpg",
+"#a3d970"
+],
+"Aqua": [
+"img/cores/thclothes/adam__aqua.jpg",
+"#05a0dd"
+],
+"Army": [
+"img/cores/thclothes/adam__army.jpg",
+"#584d33"
+],
+"Ash": [
+"img/cores/thclothes/adam__ash.jpg",
+"#cdcccb"
+],
+"Black": [
+"img/cores/thclothes/adam__black.jpg",
+"#131116"
+],
+"Brown": [
+"img/cores/thclothes/adam__brown.jpg",
+"#331d19"
+],
+"Burgundy": [
+"img/cores/thclothes/adam__burgundy.jpg",
+"#8c102b"
+],
+"Créme Brûlée": [
+"img/cores/thclothes/adam__creme-brulee.jpg",
+"#e2c9a5"
+],
+"Dusty Rose": [
+"img/cores/thclothes/adam__dusty-rose.jpg",
+"#bf6f7c"
+],
+"Eclipse Blue": [
+"img/cores/thclothes/adam__eclipse-blue.jpg",
+"#161a32"
+],
+"Everglade": [
+"img/cores/thclothes/adam__everglade.jpg",
+"#224950"
+],
+"Grey": [
+"img/cores/thclothes/adam__grey.jpg",
+"#6a5e5c"
+],
+"Grey Melange": [
+"img/cores/thclothes/adam__grey-melange.jpg",
+"#bcbabc"
+],
+"Kelly Green": [
+"img/cores/thclothes/adam__kelly-green.jpg",
+"#07a770"
+],
+"Light Blue": [
+"img/cores/thclothes/adam__light-blue.jpg",
+"#aad2e1"
+],
+"Mint": [
+"img/cores/thclothes/adam__mint.jpg",
+"#d1eded"
+],
+"Mocha Mousse": [
+"img/cores/thclothes/adam__mocha-mousse.jpg",
+"#c37958"
+],
+"Mustard": [
+"img/cores/thclothes/adam__mustard.jpg",
+"#d0881d"
+],
+"Orange": [
+"img/cores/thclothes/adam__orange.jpg",
+"#f78109"
+],
+"Pastel Salmon": [
+"img/cores/thclothes/adam__pastel-salmon.jpg",
+"#f4b9a8"
+],
+"Pastel Yellow": [
+"img/cores/thclothes/adam__pastel-yellow.jpg",
+"#f2e7c0"
+],
+"Red": [
+"img/cores/thclothes/adam__red.jpg",
+"#dc031e"
+],
+"Royal Blue": [
+"img/cores/thclothes/adam__royal-blue.jpg",
+"#102b74"
+],
+"Sand": [
+"img/cores/thclothes/adam__sand.jpg",
+"#e0bc8b"
+],
+"White": [
+"img/cores/thclothes/adam__white.jpg",
+"#e4dcdf"
+],
+"Yellow": [
+"img/cores/thclothes/adam__yellow.jpg",
+"#ebd331"
+]
+},
+"Adam Kids": {
+"Abbey Stone": [
+"img/cores/thclothes/adam-kids__abbey-stone.jpg",
+"#c8baa1"
+],
+"Aqua": [
+"img/cores/thclothes/adam-kids__aqua.jpg",
+"#0dace4"
+],
+"Black": [
+"img/cores/thclothes/adam-kids__black.jpg",
+"#0e0e0e"
+],
+"Burgundy": [
+"img/cores/thclothes/adam-kids__burgundy.jpg",
+"#9b1c37"
+],
+"Créme Brûlée": [
+"img/cores/thclothes/adam-kids__creme-brulee.jpg",
+"#e3cbaa"
+],
+"Dusty Rose": [
+"img/cores/thclothes/adam-kids__dusty-rose.jpg",
+"#cb7b88"
+],
+"Eclipse Blue": [
+"img/cores/thclothes/adam-kids__eclipse-blue.jpg",
+"#1d2137"
+],
+"Everglade": [
+"img/cores/thclothes/adam-kids__everglade.jpg",
+"#2a4f57"
+],
+"Kelly Green": [
+"img/cores/thclothes/adam-kids__kelly-green.jpg",
+"#27be8a"
+],
+"Mocha Mousse": [
+"img/cores/thclothes/adam-kids__mocha-mousse.jpg",
+"#c87d62"
+],
+"Navy Blue": [
+"img/cores/thclothes/adam-kids__navy-blue.jpg",
+"#151d2a"
+],
+"Red": [
+"img/cores/thclothes/adam-kids__red.jpg",
+"#ec0c2d"
+],
+"Royal Blue": [
+"img/cores/thclothes/adam-kids__royal-blue.jpg",
+"#243e85"
+],
+"White": [
+"img/cores/thclothes/adam-kids__white.jpg",
+"#e2e0e4"
+],
+"Yellow": [
+"img/cores/thclothes/adam-kids__yellow.jpg",
+"#fae44f"
+]
+},
+"Alexandria": {
+"Orange Fluo": [
+"img/cores/thclothes/alexandria__orange-fluo.jpg",
+"#e98650"
+],
+"Yellow Fluo": [
+"img/cores/thclothes/alexandria__yellow-fluo.jpg",
+"#ede842"
+]
+},
+"Amsterdam": {
+"Apricot": [
+"img/cores/thclothes/amsterdam__apricot.jpg",
+"#fba250"
+],
+"Black": [
+"img/cores/thclothes/amsterdam__black.jpg",
+"#1a161a"
+],
+"Grey Melange": [
+"img/cores/thclothes/amsterdam__grey-melange.jpg",
+"#d8d3d5"
+],
+"Lavender": [
+"img/cores/thclothes/amsterdam__lavender.jpg",
+"#e0bade"
+],
+"Navy Blue": [
+"img/cores/thclothes/amsterdam__navy-blue.jpg",
+"#2a243a"
+],
+"Navy Blue Melange": [
+"img/cores/thclothes/amsterdam__navy-blue-melange.jpg",
+"#625d74"
+],
+"Red": [
+"img/cores/thclothes/amsterdam__red.jpg",
+"#ee1833"
+],
+"Royal Blue": [
+"img/cores/thclothes/amsterdam__royal-blue.jpg",
+"#234594"
+],
+"White": [
+"img/cores/thclothes/amsterdam__white.jpg",
+"#e9ccd1"
+]
+},
+"Amsterdam Kids": {
+"Black": [
+"img/cores/thclothes/amsterdam-kids__black.jpg",
+"#0e0c0f"
+],
+"Grey Melange": [
+"img/cores/thclothes/amsterdam-kids__grey-melange.jpg",
+"#c0bebb"
+],
+"Navy Blue": [
+"img/cores/thclothes/amsterdam-kids__navy-blue.jpg",
+"#1a1a32"
+],
+"Red": [
+"img/cores/thclothes/amsterdam-kids__red.jpg",
+"#d02626"
+],
+"Royal Blue": [
+"img/cores/thclothes/amsterdam-kids__royal-blue.jpg",
+"#1b3c85"
+],
+"White": [
+"img/cores/thclothes/amsterdam-kids__white.jpg",
+"#dedbdd"
+]
+},
+"Amsterdam Women": {
+"Apricot": [
+"img/cores/thclothes/amsterdam-women__apricot.jpg",
+"#f59241"
+],
+"Black": [
+"img/cores/thclothes/amsterdam-women__black.jpg",
+"#17151d"
+],
+"Grey Melange": [
+"img/cores/thclothes/amsterdam-women__grey-melange.jpg",
+"#cfced7"
+],
+"Lavender": [
+"img/cores/thclothes/amsterdam-women__lavender.jpg",
+"#cfabcd"
+],
+"Navy Blue": [
+"img/cores/thclothes/amsterdam-women__navy-blue.jpg",
+"#26203a"
+],
+"Navy Blue Melange": [
+"img/cores/thclothes/amsterdam-women__navy-blue-melange.jpg",
+"#565168"
+],
+"Red": [
+"img/cores/thclothes/amsterdam-women__red.jpg",
+"#d10808"
+],
+"Red Melange": [
+"img/cores/thclothes/amsterdam-women__red-melange.jpg",
+"#ef1c3e"
+],
+"Royal Blue": [
+"img/cores/thclothes/amsterdam-women__royal-blue.jpg",
+"#234695"
+],
+"White": [
+"img/cores/thclothes/amsterdam-women__white.jpg",
+"#e7e6ea"
+]
+},
+"Ankara": {
+"Abbey Stone": [
+"img/cores/thclothes/ankara__abbey-stone.jpg",
+"#c7b89f"
+],
+"Alperce_C": [
+"img/cores/thclothes/ankara__alperce-c.jpg",
+"#fb9d51"
+],
+"Alperce_F": [
+"img/cores/thclothes/ankara__alperce-f.jpg",
+"#fa9b4e"
+],
+"Alperce_L": [
+"img/cores/thclothes/ankara__alperce-l.jpg",
+"#f9964b"
+],
+"Apple Green": [
+"img/cores/thclothes/ankara__apple-green.jpg",
+"#b4e888"
+],
+"Aqua": [
+"img/cores/thclothes/ankara__aqua.jpg",
+"#0699e8"
+],
+"Areia_C": [
+"img/cores/thclothes/ankara__areia-c.jpg",
+"#dbb175"
+],
+"Areia_F": [
+"img/cores/thclothes/ankara__areia-f.jpg",
+"#dbb175"
+],
+"Areia_L": [
+"img/cores/thclothes/ankara__areia-l.jpg",
+"#d8ad71"
+],
+"Atoll Blue": [
+"img/cores/thclothes/ankara__atoll-blue.jpg",
+"#44c9e3"
+],
+"Black": [
+"img/cores/thclothes/ankara__black.jpg",
+"#151316"
+],
+"Burgundy": [
+"img/cores/thclothes/ankara__burgundy.jpg",
+"#a31830"
+],
+"Créme Brûlée": [
+"img/cores/thclothes/ankara__creme-brulee.jpg",
+"#ebd1ac"
+],
+"Dusty Rose": [
+"img/cores/thclothes/ankara__dusty-rose.jpg",
+"#c97a87"
+],
+"Eclipse Blue": [
+"img/cores/thclothes/ankara__eclipse-blue.jpg",
+"#161a35"
+],
+"Everglade": [
+"img/cores/thclothes/ankara__everglade.jpg",
+"#2c5159"
+],
+"Grey": [
+"img/cores/thclothes/ankara__grey.jpg",
+"#6d636b"
+],
+"Grey Melange": [
+"img/cores/thclothes/ankara__grey-melange.jpg",
+"#b0afba"
+],
+"Kelly Green": [
+"img/cores/thclothes/ankara__kelly-green.jpg",
+"#08aa7f"
+],
+"Lavender": [
+"img/cores/thclothes/ankara__lavender.jpg",
+"#dcb7db"
+],
+"Mocha Mousse": [
+"img/cores/thclothes/ankara__mocha-mousse.jpg",
+"#d18866"
+],
+"Orange": [
+"img/cores/thclothes/ankara__orange.jpg",
+"#f6790c"
+],
+"Orchid Pink": [
+"img/cores/thclothes/ankara__orchid-pink.jpg",
+"#f989bb"
+],
+"Red": [
+"img/cores/thclothes/ankara__red.jpg",
+"#d80927"
+],
+"Royal Blue": [
+"img/cores/thclothes/ankara__royal-blue.jpg",
+"#193d8f"
+],
+"White": [
+"img/cores/thclothes/ankara__white.jpg",
+"#eadcdd"
+],
+"Yellow": [
+"img/cores/thclothes/ankara__yellow.jpg",
+"#f2de5c"
+],
+"cherry lacquer_C": [
+"img/cores/thclothes/ankara__cherry-lacquer-c.jpg",
+"#821337"
+],
+"cherry lacquer_F": [
+"img/cores/thclothes/ankara__cherry-lacquer-f.jpg",
+"#811236"
+],
+"cherry lacquer_L": [
+"img/cores/thclothes/ankara__cherry-lacquer-l.jpg",
+"#7e0e33"
+],
+"cool matcha_C": [
+"img/cores/thclothes/ankara__cool-matcha-c.jpg",
+"#becba1"
+],
+"cool matcha_F": [
+"img/cores/thclothes/ankara__cool-matcha-f.jpg",
+"#bdc99f"
+],
+"cool matcha_L": [
+"img/cores/thclothes/ankara__cool-matcha-l.jpg",
+"#bac49a"
+],
+"crystal blue_C": [
+"img/cores/thclothes/ankara__crystal-blue-c.jpg",
+"#c4e0ea"
+],
+"crystal blue_F": [
+"img/cores/thclothes/ankara__crystal-blue-f.jpg",
+"#c3dfe9"
+],
+"crystal blue_L": [
+"img/cores/thclothes/ankara__crystal-blue-l.jpg",
+"#bfdde7"
+]
+},
+"Ankara Kids": {
+"Abbey Stone": [
+"img/cores/thclothes/ankara-kids__abbey-stone.jpg",
+"#c7b99f"
+],
+"Apple Green": [
+"img/cores/thclothes/ankara-kids__apple-green.jpg",
+"#9ed277"
+],
+"Apricot": [
+"img/cores/thclothes/ankara-kids__apricot.jpg",
+"#fd9f50"
+],
+"Atoll Blue": [
+"img/cores/thclothes/ankara-kids__atoll-blue.jpg",
+"#36c6e1"
+],
+"Black": [
+"img/cores/thclothes/ankara-kids__black.jpg",
+"#131116"
+],
+"Créme Brûlée": [
+"img/cores/thclothes/ankara-kids__creme-brulee.jpg",
+"#e8d0ae"
+],
+"Dusty Rose": [
+"img/cores/thclothes/ankara-kids__dusty-rose.jpg",
+"#c57582"
+],
+"Eclipse Blue": [
+"img/cores/thclothes/ankara-kids__eclipse-blue.jpg",
+"#141c33"
+],
+"Everglade": [
+"img/cores/thclothes/ankara-kids__everglade.jpg",
+"#234a51"
+],
+"Fuchsia": [
+"img/cores/thclothes/ankara-kids__fuchsia.jpg",
+"#ea266a"
+],
+"Grey": [
+"img/cores/thclothes/ankara-kids__grey.jpg",
+"#606060"
+],
+"Kelly Green": [
+"img/cores/thclothes/ankara-kids__kelly-green.jpg",
+"#00976e"
+],
+"Lavender": [
+"img/cores/thclothes/ankara-kids__lavender.jpg",
+"#d3add2"
+],
+"Mocha Mousse": [
+"img/cores/thclothes/ankara-kids__mocha-mousse.jpg",
+"#c77c61"
+],
+"Orange": [
+"img/cores/thclothes/ankara-kids__orange.jpg",
+"#fb8702"
+],
+"Red": [
+"img/cores/thclothes/ankara-kids__red.jpg",
+"#cc081a"
+],
+"Royal Blue": [
+"img/cores/thclothes/ankara-kids__royal-blue.jpg",
+"#0f3489"
+],
+"White": [
+"img/cores/thclothes/ankara-kids__white.jpg",
+"#e9e5e6"
+],
+"Yellow": [
+"img/cores/thclothes/ankara-kids__yellow.jpg",
+"#ebd629"
+]
+},
+"Ankara Women": {
+"Abbey Stone": [
+"img/cores/thclothes/ankara-women__abbey-stone.jpg",
+"#c2b399"
+],
+"Apple Green": [
+"img/cores/thclothes/ankara-women__apple-green.jpg",
+"#b7e393"
+],
+"Apricot": [
+"img/cores/thclothes/ankara-women__apricot.jpg",
+"#fda356"
+],
+"Aqua": [
+"img/cores/thclothes/ankara-women__aqua.jpg",
+"#15adf9"
+],
+"Atoll Blue": [
+"img/cores/thclothes/ankara-women__atoll-blue.jpg",
+"#59dcf5"
+],
+"Black": [
+"img/cores/thclothes/ankara-women__black.jpg",
+"#1c1a1d"
+],
+"Créme Brûlée": [
+"img/cores/thclothes/ankara-women__creme-brulee.jpg",
+"#dfc5a6"
+],
+"Dusty Rose": [
+"img/cores/thclothes/ankara-women__dusty-rose.jpg",
+"#c97986"
+],
+"Eclipse Blue": [
+"img/cores/thclothes/ankara-women__eclipse-blue.jpg",
+"#292d47"
+],
+"Everglade": [
+"img/cores/thclothes/ankara-women__everglade.jpg",
+"#274d54"
+],
+"Grey": [
+"img/cores/thclothes/ankara-women__grey.jpg",
+"#5d5d5d"
+],
+"Grey Melange": [
+"img/cores/thclothes/ankara-women__grey-melange.jpg",
+"#a8a5aa"
+],
+"Kelly Green": [
+"img/cores/thclothes/ankara-women__kelly-green.jpg",
+"#01986f"
+],
+"Lavender": [
+"img/cores/thclothes/ankara-women__lavender.jpg",
+"#eec9eb"
+],
+"Mocha Mousse": [
+"img/cores/thclothes/ankara-women__mocha-mousse.jpg",
+"#c6795f"
+],
+"Orange": [
+"img/cores/thclothes/ankara-women__orange.jpg",
+"#f77906"
+],
+"Red": [
+"img/cores/thclothes/ankara-women__red.jpg",
+"#e41f3c"
+],
+"Royal Blue": [
+"img/cores/thclothes/ankara-women__royal-blue.jpg",
+"#3154a3"
+],
+"Sand": [
+"img/cores/thclothes/ankara-women__sand.jpg",
+"#e8be82"
+],
+"White": [
+"img/cores/thclothes/ankara-women__white.jpg",
+"#dfdede"
+],
+"Yellow": [
+"img/cores/thclothes/ankara-women__yellow.jpg",
+"#f7e25c"
+]
+},
+"Anunciada": {
+"Black": [
+"img/cores/thclothes/anunciada__black.jpg",
+"#060606"
+],
+"Black_Detail": [
+"img/cores/thclothes/anunciada__black-detail.jpg",
+"#040404"
+],
+"Grey Melange": [
+"img/cores/thclothes/anunciada__grey-melange.jpg",
+"#9fa0a7"
+],
+"Grey Melange_Detail": [
+"img/cores/thclothes/anunciada__grey-melange-detail.jpg",
+"#898c92"
+],
+"Navy Blue": [
+"img/cores/thclothes/anunciada__navy-blue.jpg",
+"#0c1537"
+],
+"Navy Blue_Detail": [
+"img/cores/thclothes/anunciada__navy-blue-detail.jpg",
+"#080f2d"
+],
+"Red": [
+"img/cores/thclothes/anunciada__red.jpg",
+"#ac1728"
+],
+"Red_Detail": [
+"img/cores/thclothes/anunciada__red-detail.jpg",
+"#981222"
+],
+"Royal Blue": [
+"img/cores/thclothes/anunciada__royal-blue.jpg",
+"#01326c"
+],
+"Royal Blue_Detail": [
+"img/cores/thclothes/anunciada__royal-blue-detail.jpg",
+"#01295b"
+],
+"White": [
+"img/cores/thclothes/anunciada__white.jpg",
+"#e9e9e9"
+],
+"White_Detail": [
+"img/cores/thclothes/anunciada__white-detail.jpg",
+"#e8e8e8"
+]
+},
+"Astana": {
+"Black": [
+"img/cores/thclothes/astana__black.jpg",
+"#18161b"
+],
+"Black_Back 2": [
+"img/cores/thclothes/astana__black-back-2.jpg",
+"#1a181d"
+],
+"Black_Side 2": [
+"img/cores/thclothes/astana__black-side-2.jpg",
+"#252327"
+],
+"Grey": [
+"img/cores/thclothes/astana__grey.jpg",
+"#696672"
+],
+"Grey_Back 2": [
+"img/cores/thclothes/astana__grey-back-2.jpg",
+"#6c6c7b"
+],
+"Grey_Side 2": [
+"img/cores/thclothes/astana__grey-side-2.jpg",
+"#716d7b"
+],
+"Navy Blue": [
+"img/cores/thclothes/astana__navy-blue.jpg",
+"#1c1b2b"
+],
+"Navy Blue_Back 2": [
+"img/cores/thclothes/astana__navy-blue-back-2.jpg",
+"#1f1e2e"
+],
+"Navy Blue_Side 2": [
+"img/cores/thclothes/astana__navy-blue-side-2.jpg",
+"#282736"
+]
+},
+"Athens": {
+"Black": [
+"img/cores/thclothes/athens__black.jpg",
+"#0f0f0f"
+],
+"Eclipse Blue": [
+"img/cores/thclothes/athens__eclipse-blue.jpg",
+"#141b32"
+],
+"Grey Melange": [
+"img/cores/thclothes/athens__grey-melange.jpg",
+"#c0bebe"
+],
+"Navy Blue": [
+"img/cores/thclothes/athens__navy-blue.jpg",
+"#161524"
+],
+"White": [
+"img/cores/thclothes/athens__white.jpg",
+"#d8d8d8"
+]
+},
+"Athens Women": {
+"Black": [
+"img/cores/thclothes/athens-women__black.jpg",
+"#1a181d"
+],
+"Eclipse Blue": [
+"img/cores/thclothes/athens-women__eclipse-blue.jpg",
+"#161d35"
+],
+"Fuchsia": [
+"img/cores/thclothes/athens-women__fuchsia.jpg",
+"#fb3f82"
+],
+"Grey Melange": [
+"img/cores/thclothes/athens-women__grey-melange.jpg",
+"#bbb9b9"
+],
+"White": [
+"img/cores/thclothes/athens-women__white.jpg",
+"#e7e6e9"
+]
+},
+"Axis": {
+"Black": [
+"img/cores/thclothes/axis__black.jpg",
+"#1e1e1e"
+],
+"Black_White": [
+"img/cores/thclothes/axis__black-white.jpg",
+"#b39fa0"
+],
+"Navy Blue_White": [
+"img/cores/thclothes/axis__navy-blue-white.jpg",
+"#b3a0a6"
+],
+"Red_White": [
+"img/cores/thclothes/axis__red-white.jpg",
+"#dca5a9"
+],
+"White": [
+"img/cores/thclothes/axis__white.jpg",
+"#e2e2e2"
+],
+"White_Navy Blue": [
+"img/cores/thclothes/axis__white-navy-blue.jpg",
+"#1d2336"
+]
+},
+"Baku": {
+"Black": [
+"img/cores/thclothes/baku__black.jpg",
+"#1c1a1f"
+],
+"Grey": [
+"img/cores/thclothes/baku__grey.jpg",
+"#7d7880"
+],
+"Navy Blue": [
+"img/cores/thclothes/baku__navy-blue.jpg",
+"#1e1d2b"
+],
+"Red": [
+"img/cores/thclothes/baku__red.jpg",
+"#b6051f"
+],
+"Royal Blue": [
+"img/cores/thclothes/baku__royal-blue.jpg",
+"#0f69c8"
+]
+},
+"Berlin": {
+"Black": [
+"img/cores/thclothes/berlin__black.jpg",
+"#151318"
+],
+"Burgundy": [
+"img/cores/thclothes/berlin__burgundy.jpg",
+"#8a0c1c"
+],
+"Eclipse Blue": [
+"img/cores/thclothes/berlin__eclipse-blue.jpg",
+"#141b32"
+],
+"Forest Green": [
+"img/cores/thclothes/berlin__forest-green.jpg",
+"#04605e"
+],
+"Grey": [
+"img/cores/thclothes/berlin__grey.jpg",
+"#6d6462"
+],
+"Grey Melange": [
+"img/cores/thclothes/berlin__grey-melange.jpg",
+"#a2a4a7"
+],
+"Red": [
+"img/cores/thclothes/berlin__red.jpg",
+"#c90a0a"
+],
+"Royal Blue": [
+"img/cores/thclothes/berlin__royal-blue.jpg",
+"#102a6f"
+],
+"White": [
+"img/cores/thclothes/berlin__white.jpg",
+"#e5e6e8"
+]
+},
+"Berlin Women": {
+"Black": [
+"img/cores/thclothes/berlin-women__black.jpg",
+"#0a080b"
+],
+"Black_Black": [
+"img/cores/thclothes/berlin-women__black-black.jpg",
+"#0f0d10"
+],
+"Burgundy": [
+"img/cores/thclothes/berlin-women__burgundy.jpg",
+"#65020a"
+],
+"Eclipse Blue": [
+"img/cores/thclothes/berlin-women__eclipse-blue.jpg",
+"#131a32"
+],
+"Forest Green": [
+"img/cores/thclothes/berlin-women__forest-green.jpg",
+"#02594b"
+],
+"Grey": [
+"img/cores/thclothes/berlin-women__grey.jpg",
+"#5f5b5a"
+],
+"Grey Melange": [
+"img/cores/thclothes/berlin-women__grey-melange.jpg",
+"#a9a9ac"
+],
+"Navy Blue": [
+"img/cores/thclothes/berlin-women__navy-blue.jpg",
+"#090d19"
+],
+"Red": [
+"img/cores/thclothes/berlin-women__red.jpg",
+"#c70101"
+],
+"Royal Blue": [
+"img/cores/thclothes/berlin-women__royal-blue.jpg",
+"#142967"
+],
+"White": [
+"img/cores/thclothes/berlin-women__white.jpg",
+"#e8e9ee"
+]
+},
+"Bern": {
+"Black": [
+"img/cores/thclothes/bern__black.jpg",
+"#211f24"
+],
+"Burgundy": [
+"img/cores/thclothes/bern__burgundy.jpg",
+"#a82234"
+],
+"Eclipse Blue": [
+"img/cores/thclothes/bern__eclipse-blue.jpg",
+"#11182f"
+],
+"Grey": [
+"img/cores/thclothes/bern__grey.jpg",
+"#786c6a"
+],
+"Grey Melange": [
+"img/cores/thclothes/bern__grey-melange.jpg",
+"#b9b9bf"
+],
+"Navy Blue": [
+"img/cores/thclothes/bern__navy-blue.jpg",
+"#22222e"
+],
+"Orange": [
+"img/cores/thclothes/bern__orange.jpg",
+"#f68208"
+],
+"Red": [
+"img/cores/thclothes/bern__red.jpg",
+"#f00d2e"
+],
+"Royal Blue": [
+"img/cores/thclothes/bern__royal-blue.jpg",
+"#254898"
+],
+"Sand": [
+"img/cores/thclothes/bern__sand.jpg",
+"#f2dbb6"
+],
+"White": [
+"img/cores/thclothes/bern__white.jpg",
+"#e5e5e5"
+]
+},
+"Bern Women": {
+"Black": [
+"img/cores/thclothes/bern-women__black.jpg",
+"#0e0d0f"
+],
+"Burgundy": [
+"img/cores/thclothes/bern-women__burgundy.jpg",
+"#9f1a2d"
+],
+"Eclipse Blue": [
+"img/cores/thclothes/bern-women__eclipse-blue.jpg",
+"#181e36"
+],
+"Fuchsia": [
+"img/cores/thclothes/bern-women__fuchsia.jpg",
+"#fd4084"
+],
+"Grey": [
+"img/cores/thclothes/bern-women__grey.jpg",
+"#55504d"
+],
+"Grey Melange": [
+"img/cores/thclothes/bern-women__grey-melange.jpg",
+"#a7a8b0"
+],
+"Navy Blue": [
+"img/cores/thclothes/bern-women__navy-blue.jpg",
+"#191826"
+],
+"Red": [
+"img/cores/thclothes/bern-women__red.jpg",
+"#e43042"
+],
+"Royal Blue": [
+"img/cores/thclothes/bern-women__royal-blue.jpg",
+"#1b3e91"
+],
+"White": [
+"img/cores/thclothes/bern-women__white.jpg",
+"#e4e1e4"
+]
+},
+"Bratislava": {
+"Black": [
+"img/cores/thclothes/bratislava__black.jpg",
+"#282629"
+],
+"Grey": [
+"img/cores/thclothes/bratislava__grey.jpg",
+"#97939d"
+],
+"Navy Blue": [
+"img/cores/thclothes/bratislava__navy-blue.jpg",
+"#191937"
+],
+"Sand": [
+"img/cores/thclothes/bratislava__sand.jpg",
+"#eed0a4"
+]
+},
+"Brussels": {
+"Black": [
+"img/cores/thclothes/brussels__black.jpg",
+"#20212b"
+],
+"Navy Blue": [
+"img/cores/thclothes/brussels__navy-blue.jpg",
+"#24263a"
+]
+},
+"Bucharest": {
+"Black": [
+"img/cores/thclothes/bucharest__black.jpg",
+"#1a181f"
+],
+"Eclipse Blue": [
+"img/cores/thclothes/bucharest__eclipse-blue.jpg",
+"#060d24"
+],
+"Grey Melange": [
+"img/cores/thclothes/bucharest__grey-melange.jpg",
+"#bbb9b9"
+],
+"Pastel Green": [
+"img/cores/thclothes/bucharest__pastel-green.jpg",
+"#d0d3be"
+],
+"Red": [
+"img/cores/thclothes/bucharest__red.jpg",
+"#d6001e"
+],
+"Red Melange": [
+"img/cores/thclothes/bucharest__red-melange.jpg",
+"#b83745"
+],
+"Royal Blue": [
+"img/cores/thclothes/bucharest__royal-blue.jpg",
+"#163887"
+],
+"Terracotta": [
+"img/cores/thclothes/bucharest__terracotta.jpg",
+"#ba3f25"
+],
+"White": [
+"img/cores/thclothes/bucharest__white.jpg",
+"#e1e1e1"
+]
+},
+"Bucharest Kids": {
+"Black": [
+"img/cores/thclothes/bucharest-kids__black.jpg",
+"#100b0f"
+],
+"Eclipse Blue": [
+"img/cores/thclothes/bucharest-kids__eclipse-blue.jpg",
+"#0b122a"
+],
+"Grey Melange": [
+"img/cores/thclothes/bucharest-kids__grey-melange.jpg",
+"#a7a5a6"
+],
+"Pastel Green": [
+"img/cores/thclothes/bucharest-kids__pastel-green.jpg",
+"#d2d6bd"
+],
+"Red": [
+"img/cores/thclothes/bucharest-kids__red.jpg",
+"#c60112"
+],
+"Royal Blue": [
+"img/cores/thclothes/bucharest-kids__royal-blue.jpg",
+"#113178"
+],
+"Terracotta": [
+"img/cores/thclothes/bucharest-kids__terracotta.jpg",
+"#b84726"
+],
+"White": [
+"img/cores/thclothes/bucharest-kids__white.jpg",
+"#e4dfdf"
+]
+},
+"Bucharest Women": {
+"Black": [
+"img/cores/thclothes/bucharest-women__black.jpg",
+"#17151a"
+],
+"Eclipse Blue": [
+"img/cores/thclothes/bucharest-women__eclipse-blue.jpg",
+"#10172e"
+],
+"Grey Melange": [
+"img/cores/thclothes/bucharest-women__grey-melange.jpg",
+"#c2c2c4"
+],
+"Navy Blue": [
+"img/cores/thclothes/bucharest-women__navy-blue.jpg",
+"#211c29"
+],
+"Navy Blue Melange": [
+"img/cores/thclothes/bucharest-women__navy-blue-melange.jpg",
+"#4b4a73"
+],
+"Pastel Green": [
+"img/cores/thclothes/bucharest-women__pastel-green.jpg",
+"#d1d5bf"
+],
+"Red": [
+"img/cores/thclothes/bucharest-women__red.jpg",
+"#db0324"
+],
+"Red Melange": [
+"img/cores/thclothes/bucharest-women__red-melange.jpg",
+"#9e2435"
+],
+"Royal Blue": [
+"img/cores/thclothes/bucharest-women__royal-blue.jpg",
+"#1a3a87"
+],
+"Terracotta": [
+"img/cores/thclothes/bucharest-women__terracotta.jpg",
+"#bc4128"
+],
+"White": [
+"img/cores/thclothes/bucharest-women__white.jpg",
+"#e1e1e1"
+]
+},
+"Budapest": {
+"Anthracite Melange": [
+"img/cores/thclothes/budapest__anthracite-melange.jpg",
+"#3b363c"
+],
+"Black": [
+"img/cores/thclothes/budapest__black.jpg",
+"#141013"
+],
+"Forest Green": [
+"img/cores/thclothes/budapest__forest-green.jpg",
+"#01584e"
+],
+"Grey Melange": [
+"img/cores/thclothes/budapest__grey-melange.jpg",
+"#acabb9"
+],
+"Navy Blue": [
+"img/cores/thclothes/budapest__navy-blue.jpg",
+"#1e1e31"
+],
+"Navy Blue Melange": [
+"img/cores/thclothes/budapest__navy-blue-melange.jpg",
+"#5d5971"
+],
+"Red": [
+"img/cores/thclothes/budapest__red.jpg",
+"#bf0101"
+],
+"Royal Blue": [
+"img/cores/thclothes/budapest__royal-blue.jpg",
+"#173b89"
+]
+},
+"Bérrio": {
+"Black": [
+"img/cores/thclothes/berrio__black.jpg",
+"#0e0e0e"
+],
+"Black_Detail": [
+"img/cores/thclothes/berrio__black-detail.jpg",
+"#040404"
+],
+"Grey Melange": [
+"img/cores/thclothes/berrio__grey-melange.jpg",
+"#b8babf"
+],
+"Grey Melange_Detail": [
+"img/cores/thclothes/berrio__grey-melange-detail.jpg",
+"#a3a7b2"
+],
+"Navy Blue": [
+"img/cores/thclothes/berrio__navy-blue.jpg",
+"#0e183b"
+],
+"Navy Blue_Detail": [
+"img/cores/thclothes/berrio__navy-blue-detail.jpg",
+"#080d26"
+],
+"Red": [
+"img/cores/thclothes/berrio__red.jpg",
+"#bf2634"
+],
+"Red_Detail": [
+"img/cores/thclothes/berrio__red-detail.jpg",
+"#921221"
+],
+"Royal Blue": [
+"img/cores/thclothes/berrio__royal-blue.jpg",
+"#043d7d"
+],
+"Royal Blue_Detail": [
+"img/cores/thclothes/berrio__royal-blue-detail.jpg",
+"#022756"
+],
+"White": [
+"img/cores/thclothes/berrio__white.jpg",
+"#e4cfd0"
+],
+"White_Detail": [
+"img/cores/thclothes/berrio__white-detail.jpg",
+"#e5e5e5"
+]
+},
+"Cabral": {
+"Abbey Stone": [
+"img/cores/thclothes/cabral__abbey-stone.jpg",
+"#baab90"
+],
+"Black": [
+"img/cores/thclothes/cabral__black.jpg",
+"#161417"
+],
+"Black_Red": [
+"img/cores/thclothes/cabral__black-red.jpg",
+"#121011"
+],
+"Créme Brûlée": [
+"img/cores/thclothes/cabral__creme-brulee.jpg",
+"#e8d0ae"
+],
+"Dark Grey_Pure Grey": [
+"img/cores/thclothes/cabral__dark-grey-pure-grey.jpg",
+"#46464f"
+],
+"Dusty Rose": [
+"img/cores/thclothes/cabral__dusty-rose.jpg",
+"#d67f8c"
+],
+"Everglade": [
+"img/cores/thclothes/cabral__everglade.jpg",
+"#114a54"
+],
+"Forest Green": [
+"img/cores/thclothes/cabral__forest-green.jpg",
+"#00392e"
+],
+"Mocha Mousse": [
+"img/cores/thclothes/cabral__mocha-mousse.jpg",
+"#ba7259"
+],
+"Navy Blue": [
+"img/cores/thclothes/cabral__navy-blue.jpg",
+"#0c0b1d"
+],
+"Navy Blue_White": [
+"img/cores/thclothes/cabral__navy-blue-white.jpg",
+"#0c0c1e"
+],
+"Orange": [
+"img/cores/thclothes/cabral__orange.jpg",
+"#fe620b"
+],
+"Pure Grey": [
+"img/cores/thclothes/cabral__pure-grey.jpg",
+"#b4b3b3"
+],
+"Red": [
+"img/cores/thclothes/cabral__red.jpg",
+"#c30000"
+],
+"Royal Blue": [
+"img/cores/thclothes/cabral__royal-blue.jpg",
+"#002b5c"
+],
+"White": [
+"img/cores/thclothes/cabral__white.jpg",
+"#f19fa4"
+]
+},
+"Cargo": {
+"Black": [
+"img/cores/thclothes/cargo__black.jpg",
+"#181619"
+],
+"Grey": [
+"img/cores/thclothes/cargo__grey.jpg",
+"#6b5d66"
+],
+"Navy Blue": [
+"img/cores/thclothes/cargo__navy-blue.jpg",
+"#13142d"
+]
+},
+"Cloud": {
+"Black": [
+"img/cores/thclothes/cloud__black.jpg",
+"#1e1e1e"
+],
+"Grey": [
+"img/cores/thclothes/cloud__grey.jpg",
+"#4c434c"
+],
+"Navy Blue": [
+"img/cores/thclothes/cloud__navy-blue.jpg",
+"#161b2e"
+]
+},
+"Colombo": {
+"Apricot": [
+"img/cores/thclothes/colombo__apricot.jpg",
+"#f99749"
+],
+"Black": [
+"img/cores/thclothes/colombo__black.jpg",
+"#0c0a0d"
+],
+"Caribbean Green": [
+"img/cores/thclothes/colombo__caribbean-green.jpg",
+"#3fcfc3"
+],
+"Grey Melange": [
+"img/cores/thclothes/colombo__grey-melange.jpg",
+"#c3c6ca"
+],
+"Lavender": [
+"img/cores/thclothes/colombo__lavender.jpg",
+"#d8b2d7"
+],
+"Navy Blue": [
+"img/cores/thclothes/colombo__navy-blue.jpg",
+"#1e1c2a"
+],
+"Pastel Salmon": [
+"img/cores/thclothes/colombo__pastel-salmon.jpg",
+"#dca590"
+],
+"Pastel Yellow": [
+"img/cores/thclothes/colombo__pastel-yellow.jpg",
+"#f5eea8"
+],
+"Red": [
+"img/cores/thclothes/colombo__red.jpg",
+"#c2021c"
+],
+"Royal Blue": [
+"img/cores/thclothes/colombo__royal-blue.jpg",
+"#183c8b"
+],
+"White": [
+"img/cores/thclothes/colombo__white.jpg",
+"#e7e9ef"
+]
+},
+"Delta": {
+"Abbey Stone": [
+"img/cores/thclothes/delta__abbey-stone.jpg",
+"#c8baa0"
+],
+"Apricot": [
+"img/cores/thclothes/delta__apricot.jpg",
+"#fca254"
+],
+"Army": [
+"img/cores/thclothes/delta__army.jpg",
+"#5e4b35"
+],
+"Black": [
+"img/cores/thclothes/delta__black.jpg",
+"#19171c"
+],
+"Brown": [
+"img/cores/thclothes/delta__brown.jpg",
+"#321e1a"
+],
+"Burgundy": [
+"img/cores/thclothes/delta__burgundy.jpg",
+"#a21e32"
+],
+"Caribbean Green": [
+"img/cores/thclothes/delta__caribbean-green.jpg",
+"#43d1c6"
+],
+"Créme Brûlée": [
+"img/cores/thclothes/delta__creme-brulee.jpg",
+"#e5cdad"
+],
+"Dusty Rose": [
+"img/cores/thclothes/delta__dusty-rose.jpg",
+"#cb7c89"
+],
+"Everglade": [
+"img/cores/thclothes/delta__everglade.jpg",
+"#294f56"
+],
+"Forest Green": [
+"img/cores/thclothes/delta__forest-green.jpg",
+"#0a5249"
+],
+"Grey": [
+"img/cores/thclothes/delta__grey.jpg",
+"#7f7575"
+],
+"Grey Melange": [
+"img/cores/thclothes/delta__grey-melange.jpg",
+"#cacacd"
+],
+"Kelly Green": [
+"img/cores/thclothes/delta__kelly-green.jpg",
+"#14b489"
+],
+"Lavender": [
+"img/cores/thclothes/delta__lavender.jpg",
+"#ddb7db"
+],
+"Mocha Mousse": [
+"img/cores/thclothes/delta__mocha-mousse.jpg",
+"#c1765c"
+],
+"Navy Blue": [
+"img/cores/thclothes/delta__navy-blue.jpg",
+"#3b3752"
+],
+"Orange": [
+"img/cores/thclothes/delta__orange.jpg",
+"#fc8e23"
+],
+"Pastel Salmon": [
+"img/cores/thclothes/delta__pastel-salmon.jpg",
+"#ecb7a2"
+],
+"Red": [
+"img/cores/thclothes/delta__red.jpg",
+"#fb3b44"
+],
+"Royal Blue": [
+"img/cores/thclothes/delta__royal-blue.jpg",
+"#224698"
+],
+"White": [
+"img/cores/thclothes/delta__white.jpg",
+"#e3e3e3"
+],
+"cherry lacquer_C": [
+"img/cores/thclothes/delta__cherry-lacquer-c.jpg",
+"#7f1536"
+],
+"cherry lacquer_F": [
+"img/cores/thclothes/delta__cherry-lacquer-f.jpg",
+"#821336"
+],
+"cherry lacquer_L": [
+"img/cores/thclothes/delta__cherry-lacquer-l.jpg",
+"#891c3f"
+],
+"cool matcha_C": [
+"img/cores/thclothes/delta__cool-matcha-c.jpg",
+"#bfcaa2"
+],
+"cool matcha_F": [
+"img/cores/thclothes/delta__cool-matcha-f.jpg",
+"#c4d1a8"
+],
+"cool matcha_L": [
+"img/cores/thclothes/delta__cool-matcha-l.jpg",
+"#c9d4ad"
+],
+"crystal blue_C": [
+"img/cores/thclothes/delta__crystal-blue-c.jpg",
+"#c8e2eb"
+],
+"crystal blue_F": [
+"img/cores/thclothes/delta__crystal-blue-f.jpg",
+"#cce7ef"
+],
+"crystal blue_L": [
+"img/cores/thclothes/delta__crystal-blue-l.jpg",
+"#cfe8f0"
+]
+},
+"Delta Kids": {
+"Abbey Stone": [
+"img/cores/thclothes/delta-kids__abbey-stone.jpg",
+"#c4b69c"
+],
+"Black": [
+"img/cores/thclothes/delta-kids__black.jpg",
+"#080808"
+],
+"Créme Brûlée": [
+"img/cores/thclothes/delta-kids__creme-brulee.jpg",
+"#d8bfa1"
+],
+"Dusty Rose": [
+"img/cores/thclothes/delta-kids__dusty-rose.jpg",
+"#c67784"
+],
+"Everglade": [
+"img/cores/thclothes/delta-kids__everglade.jpg",
+"#284e55"
+],
+"Grey Melange": [
+"img/cores/thclothes/delta-kids__grey-melange.jpg",
+"#c8c7c8"
+],
+"Kelly Green": [
+"img/cores/thclothes/delta-kids__kelly-green.jpg",
+"#40934d"
+],
+"Mocha Mousse": [
+"img/cores/thclothes/delta-kids__mocha-mousse.jpg",
+"#bc7258"
+],
+"Navy Blue": [
+"img/cores/thclothes/delta-kids__navy-blue.jpg",
+"#1f1a2e"
+],
+"Orange": [
+"img/cores/thclothes/delta-kids__orange.jpg",
+"#f75612"
+],
+"Red": [
+"img/cores/thclothes/delta-kids__red.jpg",
+"#d32727"
+],
+"Royal Blue": [
+"img/cores/thclothes/delta-kids__royal-blue.jpg",
+"#254794"
+],
+"White": [
+"img/cores/thclothes/delta-kids__white.jpg",
+"#e3e2e4"
+]
+},
+"Dhaka": {
+"Black": [
+"img/cores/thclothes/dhaka__black.jpg",
+"#101010"
+],
+"Eclipse Blue": [
+"img/cores/thclothes/dhaka__eclipse-blue.jpg",
+"#141835"
+],
+"Grey Melange": [
+"img/cores/thclothes/dhaka__grey-melange.jpg",
+"#adafba"
+],
+"Red": [
+"img/cores/thclothes/dhaka__red.jpg",
+"#d40018"
+],
+"Royal Blue": [
+"img/cores/thclothes/dhaka__royal-blue.jpg",
+"#0f307e"
+],
+"White": [
+"img/cores/thclothes/dhaka__white.jpg",
+"#e1e1e1"
+]
+},
+"Dias": {
+"Black": [
+"img/cores/thclothes/dias__black.jpg",
+"#262125"
+],
+"Kelly Green": [
+"img/cores/thclothes/dias__kelly-green.jpg",
+"#009157"
+],
+"Light Blue": [
+"img/cores/thclothes/dias__light-blue.jpg",
+"#489ad8"
+],
+"Navy Blue": [
+"img/cores/thclothes/dias__navy-blue.jpg",
+"#0d0c1e"
+],
+"Orange": [
+"img/cores/thclothes/dias__orange.jpg",
+"#fa5a05"
+],
+"Red": [
+"img/cores/thclothes/dias__red.jpg",
+"#c40404"
+],
+"Royal Blue": [
+"img/cores/thclothes/dias__royal-blue.jpg",
+"#002e63"
+],
+"White": [
+"img/cores/thclothes/dias__white.jpg",
+"#e0e0e0"
+]
+},
+"Dubliners": {
+"Black": [
+"img/cores/thclothes/dubliners__black.jpg",
+"#171717"
+],
+"Lime Green": [
+"img/cores/thclothes/dubliners__lime-green.jpg",
+"#65b51d"
+],
+"Navy Blue": [
+"img/cores/thclothes/dubliners__navy-blue.jpg",
+"#111930"
+],
+"Red": [
+"img/cores/thclothes/dubliners__red.jpg",
+"#be1616"
+],
+"Royal Blue": [
+"img/cores/thclothes/dubliners__royal-blue.jpg",
+"#14419a"
+]
+},
+"Dubliners Kids": {
+"Black": [
+"img/cores/thclothes/dubliners-kids__black.jpg",
+"#161616"
+],
+"Lime Green": [
+"img/cores/thclothes/dubliners-kids__lime-green.jpg",
+"#6dc41a"
+],
+"Navy Blue": [
+"img/cores/thclothes/dubliners-kids__navy-blue.jpg",
+"#0b0e2b"
+],
+"Red": [
+"img/cores/thclothes/dubliners-kids__red.jpg",
+"#c51919"
+],
+"Royal Blue": [
+"img/cores/thclothes/dubliners-kids__royal-blue.jpg",
+"#113e9a"
+]
+},
+"Dynamic": {
+"Black": [
+"img/cores/thclothes/dynamic__black.jpg",
+"#0e0e0e"
+],
+"Lime Green": [
+"img/cores/thclothes/dynamic__lime-green.jpg",
+"#5dbc03"
+],
+"Navy Blue": [
+"img/cores/thclothes/dynamic__navy-blue.jpg",
+"#0b0a25"
+],
+"Red": [
+"img/cores/thclothes/dynamic__red.jpg",
+"#bc1616"
+],
+"Royal Blue": [
+"img/cores/thclothes/dynamic__royal-blue.jpg",
+"#154b9f"
+],
+"White": [
+"img/cores/thclothes/dynamic__white.jpg",
+"#ebbcbe"
+]
+},
+"Dynamic Women": {
+"Black": [
+"img/cores/thclothes/dynamic-women__black.jpg",
+"#0d0d0d"
+],
+"Lime Green": [
+"img/cores/thclothes/dynamic-women__lime-green.jpg",
+"#5eb608"
+],
+"Navy Blue": [
+"img/cores/thclothes/dynamic-women__navy-blue.jpg",
+"#060824"
+],
+"Red": [
+"img/cores/thclothes/dynamic-women__red.jpg",
+"#bd0c13"
+],
+"Royal Blue": [
+"img/cores/thclothes/dynamic-women__royal-blue.jpg",
+"#154a90"
+],
+"White": [
+"img/cores/thclothes/dynamic-women__white.jpg",
+"#e0d7d7"
+]
+},
+"Eanes": {
+"Black": [
+"img/cores/thclothes/eanes__black.jpg",
+"#221d21"
+],
+"Grey": [
+"img/cores/thclothes/eanes__grey.jpg",
+"#5e5766"
+],
+"Navy Blue": [
+"img/cores/thclothes/eanes__navy-blue.jpg",
+"#30304b"
+],
+"Red": [
+"img/cores/thclothes/eanes__red.jpg",
+"#b81126"
+],
+"Royal Blue": [
+"img/cores/thclothes/eanes__royal-blue.jpg",
+"#005eb8"
+]
+},
+"Epoch": {
+"Black": [
+"img/cores/thclothes/epoch__black.jpg",
+"#060606"
+],
+"Eclipse Blue": [
+"img/cores/thclothes/epoch__eclipse-blue.jpg",
+"#0d1432"
+],
+"Grey Melange": [
+"img/cores/thclothes/epoch__grey-melange.jpg",
+"#c0bfbf"
+],
+"Red": [
+"img/cores/thclothes/epoch__red.jpg",
+"#db2320"
+],
+"Royal Blue": [
+"img/cores/thclothes/epoch__royal-blue.jpg",
+"#003677"
+],
+"White": [
+"img/cores/thclothes/epoch__white.jpg",
+"#ee969c"
+]
+},
+"Eve": {
+"Abbey Stone": [
+"img/cores/thclothes/eve__abbey-stone.jpg",
+"#cabca3"
+],
+"Apple Green": [
+"img/cores/thclothes/eve__apple-green.jpg",
+"#a2d27a"
+],
+"Aqua": [
+"img/cores/thclothes/eve__aqua.jpg",
+"#078ed9"
+],
+"Army": [
+"img/cores/thclothes/eve__army.jpg",
+"#544a30"
+],
+"Ash": [
+"img/cores/thclothes/eve__ash.jpg",
+"#dee1e6"
+],
+"Black": [
+"img/cores/thclothes/eve__black.jpg",
+"#17151a"
+],
+"Brown": [
+"img/cores/thclothes/eve__brown.jpg",
+"#2c1a18"
+],
+"Burgundy": [
+"img/cores/thclothes/eve__burgundy.jpg",
+"#8f0f22"
+],
+"Créme Brûlée": [
+"img/cores/thclothes/eve__creme-brulee.jpg",
+"#e4cba6"
+],
+"Dusty Rose": [
+"img/cores/thclothes/eve__dusty-rose.jpg",
+"#c57582"
+],
+"Eclipse Blue": [
+"img/cores/thclothes/eve__eclipse-blue.jpg",
+"#11172e"
+],
+"Everglade": [
+"img/cores/thclothes/eve__everglade.jpg",
+"#294e56"
+],
+"Grey": [
+"img/cores/thclothes/eve__grey.jpg",
+"#61545c"
+],
+"Grey Melange": [
+"img/cores/thclothes/eve__grey-melange.jpg",
+"#a5a0a5"
+],
+"Kelly Green": [
+"img/cores/thclothes/eve__kelly-green.jpg",
+"#04a075"
+],
+"Light Blue": [
+"img/cores/thclothes/eve__light-blue.jpg",
+"#93c6dc"
+],
+"Mint": [
+"img/cores/thclothes/eve__mint.jpg",
+"#caebeb"
+],
+"Mocha Mousse": [
+"img/cores/thclothes/eve__mocha-mousse.jpg",
+"#cb8260"
+],
+"Mustard": [
+"img/cores/thclothes/eve__mustard.jpg",
+"#cc8314"
+],
+"Navy Blue": [
+"img/cores/thclothes/eve__navy-blue.jpg",
+"#141421"
+],
+"Orange": [
+"img/cores/thclothes/eve__orange.jpg",
+"#f47203"
+],
+"Pastel Salmon": [
+"img/cores/thclothes/eve__pastel-salmon.jpg",
+"#ebb5a1"
+],
+"Red": [
+"img/cores/thclothes/eve__red.jpg",
+"#c10516"
+],
+"Royal Blue": [
+"img/cores/thclothes/eve__royal-blue.jpg",
+"#173b8c"
+],
+"Sand": [
+"img/cores/thclothes/eve__sand.jpg",
+"#cead80"
+],
+"White": [
+"img/cores/thclothes/eve__white.jpg",
+"#e6e6e9"
+],
+"Yellow": [
+"img/cores/thclothes/eve__yellow.jpg",
+"#e9d846"
+]
+},
+"Fair": {
+"Aqua": [
+"img/cores/thclothes/fair__aqua.jpg",
+"#0a8fda"
+],
+"Black": [
+"img/cores/thclothes/fair__black.jpg",
+"#08060b"
+],
+"Candy Blue": [
+"img/cores/thclothes/fair__candy-blue.jpg",
+"#b5dad9"
+],
+"Candy Green": [
+"img/cores/thclothes/fair__candy-green.jpg",
+"#b6dfc5"
+],
+"Candy Pink": [
+"img/cores/thclothes/fair__candy-pink.jpg",
+"#fee3e5"
+],
+"Eclipse Blue": [
+"img/cores/thclothes/fair__eclipse-blue.jpg",
+"#12111e"
+],
+"Eclipse Blue with White Topstitching": [
+"img/cores/thclothes/fair__eclipse-blue-with-white-topstitching.jpg",
+"#151423"
+],
+"Grey": [
+"img/cores/thclothes/fair__grey.jpg",
+"#7f7067"
+],
+"Grey Melange": [
+"img/cores/thclothes/fair__grey-melange.jpg",
+"#b3adaf"
+],
+"Orange": [
+"img/cores/thclothes/fair__orange.jpg",
+"#f97406"
+],
+"Red": [
+"img/cores/thclothes/fair__red.jpg",
+"#ba0403"
+],
+"Royal Blue": [
+"img/cores/thclothes/fair__royal-blue.jpg",
+"#173f78"
+],
+"White": [
+"img/cores/thclothes/fair__white.jpg",
+"#e8dcdc"
+]
+},
+"Fjord": {
+"Black": [
+"img/cores/thclothes/fjord__black.jpg",
+"#080808"
+],
+"White": [
+"img/cores/thclothes/fjord__white.jpg",
+"#ee7a82"
+]
+},
+"Gama": {
+"Black": [
+"img/cores/thclothes/gama__black.jpg",
+"#151316"
+],
+"Eclipse Blue": [
+"img/cores/thclothes/gama__eclipse-blue.jpg",
+"#0a1027"
+],
+"Forest Green": [
+"img/cores/thclothes/gama__forest-green.jpg",
+"#014b3e"
+],
+"Medium Grey": [
+"img/cores/thclothes/gama__medium-grey.jpg",
+"#767783"
+],
+"Pure Red": [
+"img/cores/thclothes/gama__pure-red.jpg",
+"#c1021a"
+],
+"Royal Blue": [
+"img/cores/thclothes/gama__royal-blue.jpg",
+"#024b95"
+]
+},
+"Gama Women": {
+"Black": [
+"img/cores/thclothes/gama-women__black.jpg",
+"#100e11"
+],
+"Eclipse Blue": [
+"img/cores/thclothes/gama-women__eclipse-blue.jpg",
+"#070c23"
+],
+"Forest Green": [
+"img/cores/thclothes/gama-women__forest-green.jpg",
+"#014a3d"
+],
+"Medium Grey": [
+"img/cores/thclothes/gama-women__medium-grey.jpg",
+"#787883"
+],
+"Pure Red": [
+"img/cores/thclothes/gama-women__pure-red.jpg",
+"#c2031b"
+],
+"Royal Blue": [
+"img/cores/thclothes/gama-women__royal-blue.jpg",
+"#01448d"
+]
+},
+"Harbor": {
+"Black": [
+"img/cores/thclothes/harbor__black.jpg",
+"#0b0b0b"
+],
+"Grey Melange": [
+"img/cores/thclothes/harbor__grey-melange.jpg",
+"#c4c3c3"
+],
+"Navy Blue": [
+"img/cores/thclothes/harbor__navy-blue.jpg",
+"#0c1539"
+],
+"Red": [
+"img/cores/thclothes/harbor__red.jpg",
+"#d01f18"
+],
+"Royal Blue": [
+"img/cores/thclothes/harbor__royal-blue.jpg",
+"#003978"
+],
+"White": [
+"img/cores/thclothes/harbor__white.jpg",
+"#e0e0e0"
+]
+},
+"Helsinki": {
+"Black": [
+"img/cores/thclothes/helsinki__black.jpg",
+"#08060b"
+],
+"Forest Green": [
+"img/cores/thclothes/helsinki__forest-green.jpg",
+"#004138"
+],
+"Medium Grey": [
+"img/cores/thclothes/helsinki__medium-grey.jpg",
+"#585964"
+],
+"Navy Blue": [
+"img/cores/thclothes/helsinki__navy-blue.jpg",
+"#151530"
+],
+"Red": [
+"img/cores/thclothes/helsinki__red.jpg",
+"#c40416"
+],
+"Royal Blue": [
+"img/cores/thclothes/helsinki__royal-blue.jpg",
+"#0453a0"
+]
+},
+"Helsinki Women": {
+"Black": [
+"img/cores/thclothes/helsinki-women__black.jpg",
+"#18161b"
+],
+"Forest Green": [
+"img/cores/thclothes/helsinki-women__forest-green.jpg",
+"#0d554c"
+],
+"Medium Grey": [
+"img/cores/thclothes/helsinki-women__medium-grey.jpg",
+"#777c8b"
+],
+"Navy Blue": [
+"img/cores/thclothes/helsinki-women__navy-blue.jpg",
+"#272743"
+],
+"Red": [
+"img/cores/thclothes/helsinki-women__red.jpg",
+"#c30616"
+],
+"Royal Blue": [
+"img/cores/thclothes/helsinki-women__royal-blue.jpg",
+"#034b95"
+]
+},
+"Ibiza": {
+"Black": [
+"img/cores/thclothes/ibiza__black.jpg",
+"#1b1b1b"
+],
+"White": [
+"img/cores/thclothes/ibiza__white.jpg",
+"#e6e2e1"
+]
+},
+"Karachi": {
+"Black": [
+"img/cores/thclothes/karachi__black.jpg",
+"#141118"
+],
+"Black_Back 2": [
+"img/cores/thclothes/karachi__black-back-2.jpg",
+"#131017"
+],
+"Black_Side 2": [
+"img/cores/thclothes/karachi__black-side-2.jpg",
+"#19161d"
+],
+"Candy Blue": [
+"img/cores/thclothes/karachi__candy-blue.jpg",
+"#aed4d3"
+],
+"Candy Blue_Back 2": [
+"img/cores/thclothes/karachi__candy-blue-back-2.jpg",
+"#afd2d1"
+],
+"Candy Blue_Side 2": [
+"img/cores/thclothes/karachi__candy-blue-side-2.jpg",
+"#b1d4d4"
+],
+"Candy Green": [
+"img/cores/thclothes/karachi__candy-green.jpg",
+"#afd6bc"
+],
+"Candy Green_Back 2": [
+"img/cores/thclothes/karachi__candy-green-back-2.jpg",
+"#a8ceb4"
+],
+"Candy Green_Side 2": [
+"img/cores/thclothes/karachi__candy-green-side-2.jpg",
+"#b3d8bf"
+],
+"Candy Pink": [
+"img/cores/thclothes/karachi__candy-pink.jpg",
+"#f6dedf"
+],
+"Candy Pink_Back 2": [
+"img/cores/thclothes/karachi__candy-pink-back-2.jpg",
+"#eed7d8"
+],
+"Candy Pink_Side 2": [
+"img/cores/thclothes/karachi__candy-pink-side-2.jpg",
+"#f5ddde"
+],
+"Navy Blue": [
+"img/cores/thclothes/karachi__navy-blue.jpg",
+"#1d182b"
+],
+"Navy Blue with White Topstitching": [
+"img/cores/thclothes/karachi__navy-blue-with-white-topstitching.jpg",
+"#1b1728"
+],
+"Navy Blue with White Topstitching_Back 2": [
+"img/cores/thclothes/karachi__navy-blue-with-white-topstitching-back-2.jpg",
+"#1b172a"
+],
+"Navy Blue with White Topstitching_Side 2": [
+"img/cores/thclothes/karachi__navy-blue-with-white-topstitching-side-2.jpg",
+"#1d1928"
+],
+"Navy Blue_Back 2": [
+"img/cores/thclothes/karachi__navy-blue-back-2.jpg",
+"#1b172a"
+],
+"Navy Blue_Side 2": [
+"img/cores/thclothes/karachi__navy-blue-side-2.jpg",
+"#1e1a2c"
+],
+"White": [
+"img/cores/thclothes/karachi__white.jpg",
+"#e0e0e0"
+],
+"White_Back 2": [
+"img/cores/thclothes/karachi__white-back-2.jpg",
+"#e6e6e6"
+],
+"White_Side 2": [
+"img/cores/thclothes/karachi__white-side-2.jpg",
+"#e7e6e6"
+]
+},
+"Liubliana": {
+"Black": [
+"img/cores/thclothes/liubliana__black.jpg",
+"#2e292d"
+],
+"Black_Back 2": [
+"img/cores/thclothes/liubliana__black-back-2.jpg",
+"#2d282c"
+],
+"Black_Detail": [
+"img/cores/thclothes/liubliana__black-detail.jpg",
+"#2f2c2f"
+],
+"Forest Green": [
+"img/cores/thclothes/liubliana__forest-green.jpg",
+"#086346"
+],
+"Forest Green_Back2": [
+"img/cores/thclothes/liubliana__forest-green-back2.jpg",
+"#086749"
+],
+"Forest Green_Detail": [
+"img/cores/thclothes/liubliana__forest-green-detail.jpg",
+"#075a40"
+],
+"Navy Blue": [
+"img/cores/thclothes/liubliana__navy-blue.jpg",
+"#363448"
+],
+"Navy Blue_Back 2": [
+"img/cores/thclothes/liubliana__navy-blue-back-2.jpg",
+"#353346"
+],
+"Navy Blue_Detail": [
+"img/cores/thclothes/liubliana__navy-blue-detail.jpg",
+"#353445"
+],
+"Red": [
+"img/cores/thclothes/liubliana__red.jpg",
+"#d43a3c"
+],
+"Red_Back 2": [
+"img/cores/thclothes/liubliana__red-back-2.jpg",
+"#d23a3c"
+],
+"Red_Detail": [
+"img/cores/thclothes/liubliana__red-detail.jpg",
+"#cd3c3d"
+],
+"Royal Blue": [
+"img/cores/thclothes/liubliana__royal-blue.jpg",
+"#013066"
+],
+"Royal Blue_Back 2": [
+"img/cores/thclothes/liubliana__royal-blue-back-2.jpg",
+"#00326b"
+],
+"Royal Blue_Detail": [
+"img/cores/thclothes/liubliana__royal-blue-detail.jpg",
+"#012b5d"
+]
+},
+"London": {
+"Black": [
+"img/cores/thclothes/london__black.jpg",
+"#0e0c0f"
+],
+"Sky Blue": [
+"img/cores/thclothes/london__sky-blue.jpg",
+"#c0d7f3"
+],
+"White": [
+"img/cores/thclothes/london__white.jpg",
+"#dedede"
+]
+},
+"London Women": {
+"Black": [
+"img/cores/thclothes/london-women__black.jpg",
+"#191619"
+],
+"Sky Blue": [
+"img/cores/thclothes/london-women__sky-blue.jpg",
+"#d5e6fe"
+],
+"White": [
+"img/cores/thclothes/london-women__white.jpg",
+"#e1e1e4"
+]
+},
+"Luanda": {
+"Abbey Stone": [
+"img/cores/thclothes/luanda__abbey-stone.jpg",
+"#c8b99f"
+],
+"Apple Green": [
+"img/cores/thclothes/luanda__apple-green.jpg",
+"#b5e390"
+],
+"Apricot": [
+"img/cores/thclothes/luanda__apricot.jpg",
+"#fc9e51"
+],
+"Aqua": [
+"img/cores/thclothes/luanda__aqua.jpg",
+"#06a2f1"
+],
+"Army": [
+"img/cores/thclothes/luanda__army.jpg",
+"#604625"
+],
+"Ash": [
+"img/cores/thclothes/luanda__ash.jpg",
+"#dfdfe3"
+],
+"Atoll Blue": [
+"img/cores/thclothes/luanda__atoll-blue.jpg",
+"#48d3ee"
+],
+"Black": [
+"img/cores/thclothes/luanda__black.jpg",
+"#17151a"
+],
+"Brown": [
+"img/cores/thclothes/luanda__brown.jpg",
+"#3e2723"
+],
+"Burgundy": [
+"img/cores/thclothes/luanda__burgundy.jpg",
+"#a11c30"
+],
+"Cold Grey": [
+"img/cores/thclothes/luanda__cold-grey.jpg",
+"#c4c3c5"
+],
+"Créme Brûlée": [
+"img/cores/thclothes/luanda__creme-brulee.jpg",
+"#ecd2ae"
+],
+"Digital Yellow": [
+"img/cores/thclothes/luanda__digital-yellow.jpg",
+"#ddd473"
+],
+"Dusty Rose": [
+"img/cores/thclothes/luanda__dusty-rose.jpg",
+"#ca7a87"
+],
+"Eclipse Blue": [
+"img/cores/thclothes/luanda__eclipse-blue.jpg",
+"#1d213c"
+],
+"Everglade": [
+"img/cores/thclothes/luanda__everglade.jpg",
+"#2c5159"
+],
+"Forest Green": [
+"img/cores/thclothes/luanda__forest-green.jpg",
+"#085148"
+],
+"Fuchsia": [
+"img/cores/thclothes/luanda__fuchsia.jpg",
+"#fa377c"
+],
+"Grey": [
+"img/cores/thclothes/luanda__grey.jpg",
+"#806f76"
+],
+"Grey Melange": [
+"img/cores/thclothes/luanda__grey-melange.jpg",
+"#b1acb6"
+],
+"Grey Melange_Luanda": [
+"img/cores/thclothes/luanda__grey-melange-luanda.jpg",
+"#b6b5bd"
+],
+"Kelly Green": [
+"img/cores/thclothes/luanda__kelly-green.jpg",
+"#12b287"
+],
+"Lavender": [
+"img/cores/thclothes/luanda__lavender.jpg",
+"#d9b3d7"
+],
+"Lemon": [
+"img/cores/thclothes/luanda__lemon.jpg",
+"#edea63"
+],
+"Mocha Mousse": [
+"img/cores/thclothes/luanda__mocha-mousse.jpg",
+"#d38a68"
+],
+"Mustard": [
+"img/cores/thclothes/luanda__mustard.jpg",
+"#efa50d"
+],
+"Navy Blue": [
+"img/cores/thclothes/luanda__navy-blue.jpg",
+"#222131"
+],
+"Orange": [
+"img/cores/thclothes/luanda__orange.jpg",
+"#fd8008"
+],
+"Orange_Size": [
+"img/cores/thclothes/luanda__orange-size.jpg",
+"#f37206"
+],
+"Orchid Pink": [
+"img/cores/thclothes/luanda__orchid-pink.jpg",
+"#fda2cd"
+],
+"Pastel Blue": [
+"img/cores/thclothes/luanda__pastel-blue.jpg",
+"#aabde1"
+],
+"Pastel Salmon": [
+"img/cores/thclothes/luanda__pastel-salmon.jpg",
+"#f9c9bc"
+],
+"Pastel Yellow": [
+"img/cores/thclothes/luanda__pastel-yellow.jpg",
+"#f8efd3"
+],
+"Purple": [
+"img/cores/thclothes/luanda__purple.jpg",
+"#65245f"
+],
+"Red": [
+"img/cores/thclothes/luanda__red.jpg",
+"#d51225"
+],
+"Royal Blue": [
+"img/cores/thclothes/luanda__royal-blue.jpg",
+"#204497"
+],
+"Sand": [
+"img/cores/thclothes/luanda__sand.jpg",
+"#d9af72"
+],
+"Terracotta": [
+"img/cores/thclothes/luanda__terracotta.jpg",
+"#c14b2e"
+],
+"White": [
+"img/cores/thclothes/luanda__white.jpg",
+"#eadbde"
+],
+"Yellow": [
+"img/cores/thclothes/luanda__yellow.jpg",
+"#eeda32"
+],
+"cherry lacquer_C": [
+"img/cores/thclothes/luanda__cherry-lacquer-c.jpg",
+"#88193c"
+],
+"cherry lacquer_F": [
+"img/cores/thclothes/luanda__cherry-lacquer-f.jpg",
+"#88193d"
+],
+"cherry lacquer_L": [
+"img/cores/thclothes/luanda__cherry-lacquer-l.jpg",
+"#7f1034"
+],
+"cool matcha_C": [
+"img/cores/thclothes/luanda__cool-matcha-c.jpg",
+"#c1cfa4"
+],
+"cool matcha_F": [
+"img/cores/thclothes/luanda__cool-matcha-f.jpg",
+"#c3d0a6"
+],
+"cool matcha_L": [
+"img/cores/thclothes/luanda__cool-matcha-l.jpg",
+"#b5c095"
+],
+"crystal blue_C": [
+"img/cores/thclothes/luanda__crystal-blue-c.jpg",
+"#cae5ee"
+],
+"crystal blue_F": [
+"img/cores/thclothes/luanda__crystal-blue-f.jpg",
+"#cbe6ee"
+],
+"crystal blue_L": [
+"img/cores/thclothes/luanda__crystal-blue-l.jpg",
+"#c0dde7"
+],
+"verde_jade_c": [
+"img/cores/thclothes/luanda__verde-jade-c.jpg",
+"#66ab76"
+],
+"verde_jade_l": [
+"img/cores/thclothes/luanda__verde-jade-l.jpg",
+"#589b66"
+]
+},
+"Match": {
+"Black": [
+"img/cores/thclothes/match__black.jpg",
+"#0c0a0c"
+],
+"Lime Green": [
+"img/cores/thclothes/match__lime-green.jpg",
+"#5db307"
+],
+"Navy Blue": [
+"img/cores/thclothes/match__navy-blue.jpg",
+"#0b0e2c"
+],
+"Red": [
+"img/cores/thclothes/match__red.jpg",
+"#c91d1d"
+],
+"Royal Blue": [
+"img/cores/thclothes/match__royal-blue.jpg",
+"#003b7f"
+],
+"White": [
+"img/cores/thclothes/match__white.jpg",
+"#e5e7ed"
+]
+},
+"Match Kids": {
+"Black": [
+"img/cores/thclothes/match-kids__black.jpg",
+"#060506"
+],
+"Lime Green": [
+"img/cores/thclothes/match-kids__lime-green.jpg",
+"#60b60a"
+],
+"Navy Blue": [
+"img/cores/thclothes/match-kids__navy-blue.jpg",
+"#050724"
+],
+"Red": [
+"img/cores/thclothes/match-kids__red.jpg",
+"#bd1a1a"
+],
+"Royal Blue": [
+"img/cores/thclothes/match-kids__royal-blue.jpg",
+"#00397c"
+],
+"White": [
+"img/cores/thclothes/match-kids__white.jpg",
+"#e2e5eb"
+]
+},
+"Milan": {
+"Black": [
+"img/cores/thclothes/milan__black.jpg",
+"#090809"
+],
+"Navy Blue": [
+"img/cores/thclothes/milan__navy-blue.jpg",
+"#1a1a39"
+]
+},
+"Milan Women": {
+"Black": [
+"img/cores/thclothes/milan-women__black.jpg",
+"#171618"
+],
+"Navy Blue": [
+"img/cores/thclothes/milan-women__navy-blue.jpg",
+"#171636"
+]
+},
+"Minsk": {
+"Black": [
+"img/cores/thclothes/minsk__black.jpg",
+"#2a282b"
+],
+"Navy Blue": [
+"img/cores/thclothes/minsk__navy-blue.jpg",
+"#1c1c39"
+],
+"Sand": [
+"img/cores/thclothes/minsk__sand.jpg",
+"#eed0a6"
+],
+"White": [
+"img/cores/thclothes/minsk__white.jpg",
+"#dfdfe1"
+]
+},
+"Monaco": {
+"Aqua": [
+"img/cores/thclothes/monaco__aqua.jpg",
+"#0478be"
+],
+"Black": [
+"img/cores/thclothes/monaco__black.jpg",
+"#141414"
+],
+"Eclipse Blue": [
+"img/cores/thclothes/monaco__eclipse-blue.jpg",
+"#161d3f"
+],
+"Grey": [
+"img/cores/thclothes/monaco__grey.jpg",
+"#565656"
+],
+"Grey Melange": [
+"img/cores/thclothes/monaco__grey-melange.jpg",
+"#b9b4b8"
+],
+"Kelly Green": [
+"img/cores/thclothes/monaco__kelly-green.jpg",
+"#13b37b"
+],
+"Orange": [
+"img/cores/thclothes/monaco__orange.jpg",
+"#f76104"
+],
+"Red": [
+"img/cores/thclothes/monaco__red.jpg",
+"#df0a29"
+],
+"Royal Blue": [
+"img/cores/thclothes/monaco__royal-blue.jpg",
+"#103095"
+],
+"Sand": [
+"img/cores/thclothes/monaco__sand.jpg",
+"#c39b64"
+],
+"White": [
+"img/cores/thclothes/monaco__white.jpg",
+"#dfdddd"
+],
+"Yellow": [
+"img/cores/thclothes/monaco__yellow.jpg",
+"#f6cd06"
+]
+},
+"Monaco Women": {
+"Aqua": [
+"img/cores/thclothes/monaco-women__aqua.jpg",
+"#056eb0"
+],
+"Black": [
+"img/cores/thclothes/monaco-women__black.jpg",
+"#060505"
+],
+"Eclipse Blue": [
+"img/cores/thclothes/monaco-women__eclipse-blue.jpg",
+"#0d152c"
+],
+"Grey": [
+"img/cores/thclothes/monaco-women__grey.jpg",
+"#585453"
+],
+"Grey Melange": [
+"img/cores/thclothes/monaco-women__grey-melange.jpg",
+"#a9a8a9"
+],
+"Kelly Green": [
+"img/cores/thclothes/monaco-women__kelly-green.jpg",
+"#058955"
+],
+"Orange": [
+"img/cores/thclothes/monaco-women__orange.jpg",
+"#fe6d0c"
+],
+"Red": [
+"img/cores/thclothes/monaco-women__red.jpg",
+"#c60101"
+],
+"Royal Blue": [
+"img/cores/thclothes/monaco-women__royal-blue.jpg",
+"#1a306b"
+],
+"Sand": [
+"img/cores/thclothes/monaco-women__sand.jpg",
+"#c19963"
+],
+"White": [
+"img/cores/thclothes/monaco-women__white.jpg",
+"#e6e8ef"
+],
+"Yellow": [
+"img/cores/thclothes/monaco-women__yellow.jpg",
+"#e4bc05"
+]
+},
+"Moscow": {
+"Black_ Grey Melange": [
+"img/cores/thclothes/moscow__black-grey-melange.jpg",
+"#181319"
+],
+"Black_ White": [
+"img/cores/thclothes/moscow__black-white.jpg",
+"#060509"
+],
+"Grey Melange_Navy Blue": [
+"img/cores/thclothes/moscow__grey-melange-navy-blue.jpg",
+"#cacbcf"
+],
+"Navy Blue_Grey Melange": [
+"img/cores/thclothes/moscow__navy-blue-grey-melange.jpg",
+"#2a243e"
+],
+"Pastel Salmon_Pastel White": [
+"img/cores/thclothes/moscow__pastel-salmon-pastel-white.jpg",
+"#fed9cd"
+],
+"Royal Blue_White": [
+"img/cores/thclothes/moscow__royal-blue-white.jpg",
+"#0767d0"
+]
+},
+"Move": {
+"Black": [
+"img/cores/thclothes/move__black.jpg",
+"#09080b"
+],
+"Coral Fluo": [
+"img/cores/thclothes/move__coral-fluo.jpg",
+"#f64959"
+],
+"Light Grey": [
+"img/cores/thclothes/move__light-grey.jpg",
+"#9d9d9b"
+],
+"Lime Green": [
+"img/cores/thclothes/move__lime-green.jpg",
+"#5cb008"
+],
+"Navy Blue": [
+"img/cores/thclothes/move__navy-blue.jpg",
+"#030521"
+],
+"Orange": [
+"img/cores/thclothes/move__orange.jpg",
+"#fe7c1e"
+],
+"Red": [
+"img/cores/thclothes/move__red.jpg",
+"#b91919"
+],
+"Royal Blue": [
+"img/cores/thclothes/move__royal-blue.jpg",
+"#10408a"
+],
+"White": [
+"img/cores/thclothes/move__white.jpg",
+"#ebe7e9"
+],
+"Yellow Fluo": [
+"img/cores/thclothes/move__yellow-fluo.jpg",
+"#e8e712"
+]
+},
+"Move Kids": {
+"Black": [
+"img/cores/thclothes/move-kids__black.jpg",
+"#09080c"
+],
+"Coral Fluo": [
+"img/cores/thclothes/move-kids__coral-fluo.jpg",
+"#fb4a5a"
+],
+"Light Grey": [
+"img/cores/thclothes/move-kids__light-grey.jpg",
+"#a7a4a2"
+],
+"Lime Green": [
+"img/cores/thclothes/move-kids__lime-green.jpg",
+"#59ab05"
+],
+"Navy Blue": [
+"img/cores/thclothes/move-kids__navy-blue.jpg",
+"#040624"
+],
+"Orange": [
+"img/cores/thclothes/move-kids__orange.jpg",
+"#fe8020"
+],
+"Red": [
+"img/cores/thclothes/move-kids__red.jpg",
+"#c31616"
+],
+"Royal Blue": [
+"img/cores/thclothes/move-kids__royal-blue.jpg",
+"#144796"
+],
+"White": [
+"img/cores/thclothes/move-kids__white.jpg",
+"#ef757c"
+],
+"Yellow Fluo": [
+"img/cores/thclothes/move-kids__yellow-fluo.jpg",
+"#f2f230"
+]
+},
+"Nova women": {
+"Black": [
+"img/cores/thclothes/nova-women__black.jpg",
+"#050505"
+],
+"Eclipse Blue": [
+"img/cores/thclothes/nova-women__eclipse-blue.jpg",
+"#080e2b"
+],
+"Grey Melange": [
+"img/cores/thclothes/nova-women__grey-melange.jpg",
+"#bbbcbe"
+],
+"Red": [
+"img/cores/thclothes/nova-women__red.jpg",
+"#d31818"
+],
+"Royal Blue": [
+"img/cores/thclothes/nova-women__royal-blue.jpg",
+"#003574"
+],
+"White": [
+"img/cores/thclothes/nova-women__white.jpg",
+"#e6ced0"
+]
+},
+"Oracle": {
+"Black": [
+"img/cores/thclothes/oracle__black.jpg",
+"#13151a"
+],
+"Navy Blue": [
+"img/cores/thclothes/oracle__navy-blue.jpg",
+"#111a3a"
+],
+"Red": [
+"img/cores/thclothes/oracle__red.jpg",
+"#a01828"
+],
+"Royal Blue": [
+"img/cores/thclothes/oracle__royal-blue.jpg",
+"#13457e"
+],
+"Sky Blue": [
+"img/cores/thclothes/oracle__sky-blue.jpg",
+"#60b0db"
+]
+},
+"Oracle Kids": {
+"Black": [
+"img/cores/thclothes/oracle-kids__black.jpg",
+"#17191e"
+],
+"Navy Blue": [
+"img/cores/thclothes/oracle-kids__navy-blue.jpg",
+"#111a3c"
+],
+"Red": [
+"img/cores/thclothes/oracle-kids__red.jpg",
+"#a5192a"
+],
+"Royal Blue": [
+"img/cores/thclothes/oracle-kids__royal-blue.jpg",
+"#0c3f79"
+],
+"Sky Blue": [
+"img/cores/thclothes/oracle-kids__sky-blue.jpg",
+"#6abce8"
+]
+},
+"Paris": {
+"Black": [
+"img/cores/thclothes/paris__black.jpg",
+"#1f1c25"
+],
+"Burgundy": [
+"img/cores/thclothes/paris__burgundy.jpg",
+"#662239"
+],
+"Grey": [
+"img/cores/thclothes/paris__grey.jpg",
+"#aba9a9"
+],
+"Sky Blue": [
+"img/cores/thclothes/paris__sky-blue.jpg",
+"#b5d1f3"
+],
+"White": [
+"img/cores/thclothes/paris__white.jpg",
+"#d5d5d5"
+]
+},
+"Paris Women": {
+"Black": [
+"img/cores/thclothes/paris-women__black.jpg",
+"#212027"
+],
+"Burgundy": [
+"img/cores/thclothes/paris-women__burgundy.jpg",
+"#68243a"
+],
+"Grey": [
+"img/cores/thclothes/paris-women__grey.jpg",
+"#a1a0a0"
+],
+"Sky Blue": [
+"img/cores/thclothes/paris-women__sky-blue.jpg",
+"#cedffc"
+],
+"White": [
+"img/cores/thclothes/paris-women__white.jpg",
+"#e5e5e5"
+]
+},
+"Phoenix": {
+"Abbey Stone": [
+"img/cores/thclothes/phoenix__abbey-stone.jpg",
+"#bfb196"
+],
+"Apricot": [
+"img/cores/thclothes/phoenix__apricot.jpg",
+"#fd9d4e"
+],
+"Army": [
+"img/cores/thclothes/phoenix__army.jpg",
+"#967a60"
+],
+"Ash": [
+"img/cores/thclothes/phoenix__ash.jpg",
+"#e1e1e1"
+],
+"Black": [
+"img/cores/thclothes/phoenix__black.jpg",
+"#191418"
+],
+"Brown": [
+"img/cores/thclothes/phoenix__brown.jpg",
+"#422b27"
+],
+"Burgundy": [
+"img/cores/thclothes/phoenix__burgundy.jpg",
+"#aa2135"
+],
+"Caribbean Green": [
+"img/cores/thclothes/phoenix__caribbean-green.jpg",
+"#7be0e5"
+],
+"Créme Brûlée": [
+"img/cores/thclothes/phoenix__creme-brulee.jpg",
+"#ead0ab"
+],
+"Dusty Rose": [
+"img/cores/thclothes/phoenix__dusty-rose.jpg",
+"#ca7e8a"
+],
+"Everglade": [
+"img/cores/thclothes/phoenix__everglade.jpg",
+"#194952"
+],
+"Forest Green": [
+"img/cores/thclothes/phoenix__forest-green.jpg",
+"#09584b"
+],
+"Grey": [
+"img/cores/thclothes/phoenix__grey.jpg",
+"#877b7c"
+],
+"Grey Melange": [
+"img/cores/thclothes/phoenix__grey-melange.jpg",
+"#cfc5c7"
+],
+"Kelly Green": [
+"img/cores/thclothes/phoenix__kelly-green.jpg",
+"#01a67a"
+],
+"Lavender": [
+"img/cores/thclothes/phoenix__lavender.jpg",
+"#dbb5da"
+],
+"Lemon": [
+"img/cores/thclothes/phoenix__lemon.jpg",
+"#f7f487"
+],
+"Mocha Mousse": [
+"img/cores/thclothes/phoenix__mocha-mousse.jpg",
+"#d88f6e"
+],
+"Mustard": [
+"img/cores/thclothes/phoenix__mustard.jpg",
+"#faaf10"
+],
+"Navy Blue": [
+"img/cores/thclothes/phoenix__navy-blue.jpg",
+"#38344f"
+],
+"Orange": [
+"img/cores/thclothes/phoenix__orange.jpg",
+"#f68317"
+],
+"Pastel Blue": [
+"img/cores/thclothes/phoenix__pastel-blue.jpg",
+"#b5d4f8"
+],
+"Pastel Green": [
+"img/cores/thclothes/phoenix__pastel-green.jpg",
+"#dbebd3"
+],
+"Pastel Pink": [
+"img/cores/thclothes/phoenix__pastel-pink.jpg",
+"#e1d4da"
+],
+"Pastel Salmon": [
+"img/cores/thclothes/phoenix__pastel-salmon.jpg",
+"#fad2c5"
+],
+"Pastel Yellow": [
+"img/cores/thclothes/phoenix__pastel-yellow.jpg",
+"#f1edd2"
+],
+"Purple": [
+"img/cores/thclothes/phoenix__purple.jpg",
+"#63215e"
+],
+"Red": [
+"img/cores/thclothes/phoenix__red.jpg",
+"#f7333c"
+],
+"Royal Blue": [
+"img/cores/thclothes/phoenix__royal-blue.jpg",
+"#183c8f"
+],
+"White": [
+"img/cores/thclothes/phoenix__white.jpg",
+"#e5e5e5"
+],
+"cherry lacquer_C": [
+"img/cores/thclothes/phoenix__cherry-lacquer-c.jpg",
+"#7f0d32"
+],
+"cherry lacquer_F": [
+"img/cores/thclothes/phoenix__cherry-lacquer-f.jpg",
+"#810e34"
+],
+"cherry lacquer_Fc": [
+"img/cores/thclothes/phoenix__cherry-lacquer-fc.jpg",
+"#7c0c30"
+],
+"cherry lacquer_L": [
+"img/cores/thclothes/phoenix__cherry-lacquer-l.jpg",
+"#7f0d32"
+],
+"cool matcha_C": [
+"img/cores/thclothes/phoenix__cool-matcha-c.jpg",
+"#bbc89c"
+],
+"cool matcha_F": [
+"img/cores/thclothes/phoenix__cool-matcha-f.jpg",
+"#bcca9e"
+],
+"cool matcha_Fc": [
+"img/cores/thclothes/phoenix__cool-matcha-fc.jpg",
+"#b7c69a"
+],
+"cool matcha_L": [
+"img/cores/thclothes/phoenix__cool-matcha-l.jpg",
+"#b9c79b"
+],
+"crystal blue_C": [
+"img/cores/thclothes/phoenix__crystal-blue-c.jpg",
+"#b9d7e2"
+],
+"crystal blue_F": [
+"img/cores/thclothes/phoenix__crystal-blue-f.jpg",
+"#bad8e3"
+],
+"crystal blue_Fc": [
+"img/cores/thclothes/phoenix__crystal-blue-fc.jpg",
+"#b7d5e0"
+],
+"crystal blue_L": [
+"img/cores/thclothes/phoenix__crystal-blue-l.jpg",
+"#b8d6e1"
+]
+},
+"Phoenix Kids": {
+"Abbey Stone": [
+"img/cores/thclothes/phoenix-kids__abbey-stone.jpg",
+"#c5b79d"
+],
+"Aqua": [
+"img/cores/thclothes/phoenix-kids__aqua.jpg",
+"#059eed"
+],
+"Black": [
+"img/cores/thclothes/phoenix-kids__black.jpg",
+"#1d181c"
+],
+"Caribbean Green": [
+"img/cores/thclothes/phoenix-kids__caribbean-green.jpg",
+"#37b9b8"
+],
+"Créme Brûlée": [
+"img/cores/thclothes/phoenix-kids__creme-brulee.jpg",
+"#e8cfab"
+],
+"Dusty Rose": [
+"img/cores/thclothes/phoenix-kids__dusty-rose.jpg",
+"#c1717e"
+],
+"Everglade": [
+"img/cores/thclothes/phoenix-kids__everglade.jpg",
+"#224a54"
+],
+"Fuchsia": [
+"img/cores/thclothes/phoenix-kids__fuchsia.jpg",
+"#f23275"
+],
+"Grey Melange": [
+"img/cores/thclothes/phoenix-kids__grey-melange.jpg",
+"#c9c4c8"
+],
+"Grey Melange_Front 2": [
+"img/cores/thclothes/phoenix-kids__grey-melange-front-2.jpg",
+"#c8c3c7"
+],
+"Mocha Mousse": [
+"img/cores/thclothes/phoenix-kids__mocha-mousse.jpg",
+"#ce8462"
+],
+"Navy Blue": [
+"img/cores/thclothes/phoenix-kids__navy-blue.jpg",
+"#2e2a44"
+],
+"Pastel Blue": [
+"img/cores/thclothes/phoenix-kids__pastel-blue.jpg",
+"#6b8aac"
+],
+"Pastel Salmon": [
+"img/cores/thclothes/phoenix-kids__pastel-salmon.jpg",
+"#e8b19d"
+],
+"Pastel Yellow": [
+"img/cores/thclothes/phoenix-kids__pastel-yellow.jpg",
+"#e1d099"
+],
+"Red": [
+"img/cores/thclothes/phoenix-kids__red.jpg",
+"#cf1414"
+],
+"Royal Blue": [
+"img/cores/thclothes/phoenix-kids__royal-blue.jpg",
+"#14388a"
+],
+"White": [
+"img/cores/thclothes/phoenix-kids__white.jpg",
+"#dfdfe1"
+]
+},
+"Pixel": {
+"Army": [
+"img/cores/thclothes/pixel__army.jpg",
+"#47543e"
+],
+"Black": [
+"img/cores/thclothes/pixel__black.jpg",
+"#17151a"
+],
+"Dark Grey": [
+"img/cores/thclothes/pixel__dark-grey.jpg",
+"#4c4a4f"
+],
+"Navy Blue": [
+"img/cores/thclothes/pixel__navy-blue.jpg",
+"#161328"
+]
+},
+"Pulse": {
+"Black": [
+"img/cores/thclothes/pulse__black.jpg",
+"#141414"
+],
+"Dark Grey": [
+"img/cores/thclothes/pulse__dark-grey.jpg",
+"#3c3a45"
+],
+"Forest Green": [
+"img/cores/thclothes/pulse__forest-green.jpg",
+"#2e4f48"
+],
+"Navy Blue": [
+"img/cores/thclothes/pulse__navy-blue.jpg",
+"#0e1533"
+],
+"Red": [
+"img/cores/thclothes/pulse__red.jpg",
+"#ad1127"
+],
+"White": [
+"img/cores/thclothes/pulse__white.jpg",
+"#e3e3e7"
+]
+},
+"Pátria": {
+"Black": [
+"img/cores/thclothes/patria__black.jpg",
+"#0d0d0d"
+],
+"Black_Detail": [
+"img/cores/thclothes/patria__black-detail.jpg",
+"#090909"
+],
+"Grey Melange": [
+"img/cores/thclothes/patria__grey-melange.jpg",
+"#a4a6ac"
+],
+"Grey Melange_Detail": [
+"img/cores/thclothes/patria__grey-melange-detail.jpg",
+"#888a90"
+],
+"Navy Blue": [
+"img/cores/thclothes/patria__navy-blue.jpg",
+"#0e1637"
+],
+"Navy Blue_Detail": [
+"img/cores/thclothes/patria__navy-blue-detail.jpg",
+"#090f2a"
+],
+"Red": [
+"img/cores/thclothes/patria__red.jpg",
+"#af1c2c"
+],
+"Red_Detail": [
+"img/cores/thclothes/patria__red-detail.jpg",
+"#9d1425"
+],
+"Royal Blue": [
+"img/cores/thclothes/patria__royal-blue.jpg",
+"#01336b"
+],
+"Royal Blue_Detail": [
+"img/cores/thclothes/patria__royal-blue-detail.jpg",
+"#012b5c"
+],
+"White": [
+"img/cores/thclothes/patria__white.jpg",
+"#ef7c83"
+],
+"White_Detail": [
+"img/cores/thclothes/patria__white-detail.jpg",
+"#eebabd"
+]
+},
+"Quasar": {
+"Black": [
+"img/cores/thclothes/quasar__black.jpg",
+"#121212"
+],
+"Grey Melange": [
+"img/cores/thclothes/quasar__grey-melange.jpg",
+"#c9c9c8"
+],
+"Navy Blue": [
+"img/cores/thclothes/quasar__navy-blue.jpg",
+"#0a1336"
+],
+"Red": [
+"img/cores/thclothes/quasar__red.jpg",
+"#c30907"
+],
+"Royal Blue": [
+"img/cores/thclothes/quasar__royal-blue.jpg",
+"#00336f"
+],
+"White": [
+"img/cores/thclothes/quasar__white.jpg",
+"#e1b0b2"
+]
+},
+"Quito": {
+"Abbey Stone": [
+"img/cores/thclothes/quito__abbey-stone.jpg",
+"#cabc9f"
+],
+"Apple Green": [
+"img/cores/thclothes/quito__apple-green.jpg",
+"#9ed277"
+],
+"Apricot": [
+"img/cores/thclothes/quito__apricot.jpg",
+"#fd9f50"
+],
+"Aqua": [
+"img/cores/thclothes/quito__aqua.jpg",
+"#0193e2"
+],
+"Atoll Blue": [
+"img/cores/thclothes/quito__atoll-blue.jpg",
+"#36c6e1"
+],
+"Black": [
+"img/cores/thclothes/quito__black.jpg",
+"#131116"
+],
+"Cold Grey": [
+"img/cores/thclothes/quito__cold-grey.jpg",
+"#c3c3c5"
+],
+"Créme Brûlée": [
+"img/cores/thclothes/quito__creme-brulee.jpg",
+"#ebd1ac"
+],
+"Digital Yellow": [
+"img/cores/thclothes/quito__digital-yellow.jpg",
+"#e6df8e"
+],
+"Dusty Rose": [
+"img/cores/thclothes/quito__dusty-rose.jpg",
+"#cc7c89"
+],
+"Eclipse Blue": [
+"img/cores/thclothes/quito__eclipse-blue.jpg",
+"#10132c"
+],
+"Everglade": [
+"img/cores/thclothes/quito__everglade.jpg",
+"#2a5057"
+],
+"Fuchsia": [
+"img/cores/thclothes/quito__fuchsia.jpg",
+"#ea266a"
+],
+"Grey": [
+"img/cores/thclothes/quito__grey.jpg",
+"#666565"
+],
+"Grey Melange": [
+"img/cores/thclothes/quito__grey-melange.jpg",
+"#a9a9b5"
+],
+"Kelly Green": [
+"img/cores/thclothes/quito__kelly-green.jpg",
+"#01a174"
+],
+"Lavender": [
+"img/cores/thclothes/quito__lavender.jpg",
+"#d0abcf"
+],
+"Mint": [
+"img/cores/thclothes/quito__mint.jpg",
+"#c9edec"
+],
+"Mocha Mousse": [
+"img/cores/thclothes/quito__mocha-mousse.jpg",
+"#d38a68"
+],
+"Mustard": [
+"img/cores/thclothes/quito__mustard.jpg",
+"#e99e07"
+],
+"Orange": [
+"img/cores/thclothes/quito__orange.jpg",
+"#fb8702"
+],
+"Orchid Pink": [
+"img/cores/thclothes/quito__orchid-pink.jpg",
+"#f38dbc"
+],
+"Pastel Blue": [
+"img/cores/thclothes/quito__pastel-blue.jpg",
+"#94a7c9"
+],
+"Red": [
+"img/cores/thclothes/quito__red.jpg",
+"#cc081a"
+],
+"Royal Blue": [
+"img/cores/thclothes/quito__royal-blue.jpg",
+"#0f3489"
+],
+"Terracotta": [
+"img/cores/thclothes/quito__terracotta.jpg",
+"#ba4126"
+],
+"White": [
+"img/cores/thclothes/quito__white.jpg",
+"#e9e5e6"
+],
+"Yellow": [
+"img/cores/thclothes/quito__yellow.jpg",
+"#ebd629"
+],
+"cherry lacquer_C": [
+"img/cores/thclothes/quito__cherry-lacquer-c.jpg",
+"#88183d"
+],
+"cherry lacquer_F": [
+"img/cores/thclothes/quito__cherry-lacquer-f.jpg",
+"#821237"
+],
+"cherry lacquer_L": [
+"img/cores/thclothes/quito__cherry-lacquer-l.jpg",
+"#8b1b3f"
+],
+"cool matcha_C": [
+"img/cores/thclothes/quito__cool-matcha-c.jpg",
+"#c4d2a7"
+],
+"cool matcha_F": [
+"img/cores/thclothes/quito__cool-matcha-f.jpg",
+"#bdcb9f"
+],
+"cool matcha_L": [
+"img/cores/thclothes/quito__cool-matcha-l.jpg",
+"#c4d1a6"
+],
+"crystal blue_C": [
+"img/cores/thclothes/quito__crystal-blue-c.jpg",
+"#cbe6ef"
+],
+"crystal blue_F": [
+"img/cores/thclothes/quito__crystal-blue-f.jpg",
+"#c6e3eb"
+],
+"crystal blue_L": [
+"img/cores/thclothes/quito__crystal-blue-l.jpg",
+"#cae5ee"
+]
+},
+"Rome": {
+"Black_Grey": [
+"img/cores/thclothes/rome__black-grey.jpg",
+"#17141b"
+],
+"Grey Melange_Orange": [
+"img/cores/thclothes/rome__grey-melange-orange.jpg",
+"#b4b5be"
+],
+"Grey_Black": [
+"img/cores/thclothes/rome__grey-black.jpg",
+"#826f75"
+],
+"Navy Blue_White": [
+"img/cores/thclothes/rome__navy-blue-white.jpg",
+"#23212f"
+],
+"Red_Grey": [
+"img/cores/thclothes/rome__red-grey.jpg",
+"#e70e32"
+],
+"Royal Blue_White": [
+"img/cores/thclothes/rome__royal-blue-white.jpg",
+"#14309d"
+],
+"White_Navy Blue": [
+"img/cores/thclothes/rome__white-navy-blue.jpg",
+"#dabcc0"
+]
+},
+"Rome Women": {
+"Black_Gey": [
+"img/cores/thclothes/rome-women__black-gey.jpg",
+"#0a070e"
+],
+"Grey Melange_Orange": [
+"img/cores/thclothes/rome-women__grey-melange-orange.jpg",
+"#a8a3ac"
+],
+"Grey_Black": [
+"img/cores/thclothes/rome-women__grey-black.jpg",
+"#756369"
+],
+"Navy Blue_White": [
+"img/cores/thclothes/rome-women__navy-blue-white.jpg",
+"#191725"
+],
+"Red_Grey": [
+"img/cores/thclothes/rome-women__red-grey.jpg",
+"#d60222"
+],
+"Royal Blue_White": [
+"img/cores/thclothes/rome-women__royal-blue-white.jpg",
+"#0b2691"
+],
+"White_Navy Blue": [
+"img/cores/thclothes/rome-women__white-navy-blue.jpg",
+"#e8e6e7"
+]
+},
+"Run": {
+"Black": [
+"img/cores/thclothes/run__black.jpg",
+"#141414"
+],
+"Lime Green": [
+"img/cores/thclothes/run__lime-green.jpg",
+"#7dba2c"
+],
+"Navy Blue": [
+"img/cores/thclothes/run__navy-blue.jpg",
+"#191c37"
+],
+"Red": [
+"img/cores/thclothes/run__red.jpg",
+"#c02424"
+],
+"Royal Blue": [
+"img/cores/thclothes/run__royal-blue.jpg",
+"#214590"
+],
+"White": [
+"img/cores/thclothes/run__white.jpg",
+"#f2959a"
+]
+},
+"Run Kids": {
+"Black": [
+"img/cores/thclothes/run-kids__black.jpg",
+"#2b2022"
+],
+"Lime Green": [
+"img/cores/thclothes/run-kids__lime-green.jpg",
+"#69a810"
+],
+"Navy Blue": [
+"img/cores/thclothes/run-kids__navy-blue.jpg",
+"#251d30"
+],
+"Red": [
+"img/cores/thclothes/run-kids__red.jpg",
+"#bd2728"
+],
+"Royal Blue": [
+"img/cores/thclothes/run-kids__royal-blue.jpg",
+"#2b4da6"
+],
+"White": [
+"img/cores/thclothes/run-kids__white.jpg",
+"#f0abaf"
+]
+},
+"Shield": {
+"Black": [
+"img/cores/thclothes/shield__black.jpg",
+"#151515"
+],
+"Grey": [
+"img/cores/thclothes/shield__grey.jpg",
+"#443f45"
+],
+"Navy Blue": [
+"img/cores/thclothes/shield__navy-blue.jpg",
+"#0e1325"
+]
+},
+"Shield Women": {
+"Black": [
+"img/cores/thclothes/shield-women__black.jpg",
+"#151515"
+],
+"Grey": [
+"img/cores/thclothes/shield-women__grey.jpg",
+"#443c43"
+],
+"Navy Blue": [
+"img/cores/thclothes/shield-women__navy-blue.jpg",
+"#0d1224"
+]
+},
+"Skopje": {
+"Black": [
+"img/cores/thclothes/skopje__black.jpg",
+"#27222e"
+],
+"Navy Blue": [
+"img/cores/thclothes/skopje__navy-blue.jpg",
+"#262940"
+],
+"Red": [
+"img/cores/thclothes/skopje__red.jpg",
+"#c42233"
+],
+"Royal Blue": [
+"img/cores/thclothes/skopje__royal-blue.jpg",
+"#003269"
+]
+},
+"Sofia": {
+"Abbey Stone": [
+"img/cores/thclothes/sofia__abbey-stone.jpg",
+"#c4b69c"
+],
+"Apple Green": [
+"img/cores/thclothes/sofia__apple-green.jpg",
+"#84b554"
+],
+"Apricot": [
+"img/cores/thclothes/sofia__apricot.jpg",
+"#fda458"
+],
+"Aqua": [
+"img/cores/thclothes/sofia__aqua.jpg",
+"#0ba1ef"
+],
+"Army": [
+"img/cores/thclothes/sofia__army.jpg",
+"#6e5338"
+],
+"Ash": [
+"img/cores/thclothes/sofia__ash.jpg",
+"#e3e5ea"
+],
+"Atoll Blue": [
+"img/cores/thclothes/sofia__atoll-blue.jpg",
+"#4ed1eb"
+],
+"Black": [
+"img/cores/thclothes/sofia__black.jpg",
+"#151318"
+],
+"Brown": [
+"img/cores/thclothes/sofia__brown.jpg",
+"#4f3c38"
+],
+"Burgundy": [
+"img/cores/thclothes/sofia__burgundy.jpg",
+"#ab283b"
+],
+"Cold Grey": [
+"img/cores/thclothes/sofia__cold-grey.jpg",
+"#c4c3c5"
+],
+"Créme Brûlée": [
+"img/cores/thclothes/sofia__creme-brulee.jpg",
+"#e3c9a6"
+],
+"Digital Yellow": [
+"img/cores/thclothes/sofia__digital-yellow.jpg",
+"#ddd479"
+],
+"Dusty Rose": [
+"img/cores/thclothes/sofia__dusty-rose.jpg",
+"#c97986"
+],
+"Eclipse Blue": [
+"img/cores/thclothes/sofia__eclipse-blue.jpg",
+"#1f233e"
+],
+"Everglade": [
+"img/cores/thclothes/sofia__everglade.jpg",
+"#2b5058"
+],
+"Forest Green": [
+"img/cores/thclothes/sofia__forest-green.jpg",
+"#084f47"
+],
+"Fuchsia": [
+"img/cores/thclothes/sofia__fuchsia.jpg",
+"#fb3c7f"
+],
+"Grey": [
+"img/cores/thclothes/sofia__grey.jpg",
+"#7d6d76"
+],
+"Grey Melange": [
+"img/cores/thclothes/sofia__grey-melange.jpg",
+"#a8a2a7"
+],
+"Jade Green": [
+"img/cores/thclothes/sofia__jade-green.jpg",
+"#5c9c68"
+],
+"Kelly Green": [
+"img/cores/thclothes/sofia__kelly-green.jpg",
+"#06a97d"
+],
+"Lavender": [
+"img/cores/thclothes/sofia__lavender.jpg",
+"#e5c0e3"
+],
+"Lemon": [
+"img/cores/thclothes/sofia__lemon.jpg",
+"#ead84d"
+],
+"Mocha Mousse": [
+"img/cores/thclothes/sofia__mocha-mousse.jpg",
+"#cf8563"
+],
+"Mustard": [
+"img/cores/thclothes/sofia__mustard.jpg",
+"#f1a612"
+],
+"Navy Blue": [
+"img/cores/thclothes/sofia__navy-blue.jpg",
+"#242331"
+],
+"Orange": [
+"img/cores/thclothes/sofia__orange.jpg",
+"#fb7b08"
+],
+"Orchid Pink": [
+"img/cores/thclothes/sofia__orchid-pink.jpg",
+"#faa1cb"
+],
+"Pastel Blue": [
+"img/cores/thclothes/sofia__pastel-blue.jpg",
+"#bacef2"
+],
+"Pastel Salmon": [
+"img/cores/thclothes/sofia__pastel-salmon.jpg",
+"#fed4c7"
+],
+"Pastel Yellow": [
+"img/cores/thclothes/sofia__pastel-yellow.jpg",
+"#fdf5c8"
+],
+"Purple": [
+"img/cores/thclothes/sofia__purple.jpg",
+"#6a2965"
+],
+"Red": [
+"img/cores/thclothes/sofia__red.jpg",
+"#e42f42"
+],
+"Royal Blue": [
+"img/cores/thclothes/sofia__royal-blue.jpg",
+"#1e4193"
+],
+"Sand": [
+"img/cores/thclothes/sofia__sand.jpg",
+"#e3b97e"
+],
+"Terracotta": [
+"img/cores/thclothes/sofia__terracotta.jpg",
+"#cf5b39"
+],
+"White": [
+"img/cores/thclothes/sofia__white.jpg",
+"#dedde0"
+],
+"Yellow": [
+"img/cores/thclothes/sofia__yellow.jpg",
+"#fdf32e"
+]
+},
+"Sofia Regular": {
+"Aqua": [
+"img/cores/thclothes/sofia-regular__aqua.jpg",
+"#0690dd"
+],
+"Black": [
+"img/cores/thclothes/sofia-regular__black.jpg",
+"#080609"
+],
+"Eclipse Blue": [
+"img/cores/thclothes/sofia-regular__eclipse-blue.jpg",
+"#080e24"
+],
+"Grey": [
+"img/cores/thclothes/sofia-regular__grey.jpg",
+"#6c625b"
+],
+"Grey Melange": [
+"img/cores/thclothes/sofia-regular__grey-melange.jpg",
+"#aba7a7"
+],
+"Orange": [
+"img/cores/thclothes/sofia-regular__orange.jpg",
+"#fa6c04"
+],
+"Red": [
+"img/cores/thclothes/sofia-regular__red.jpg",
+"#b91111"
+],
+"Royal Blue": [
+"img/cores/thclothes/sofia-regular__royal-blue.jpg",
+"#143787"
+],
+"White": [
+"img/cores/thclothes/sofia-regular__white.jpg",
+"#ee898e"
+]
+},
+"Spectrum": {
+"Black_White": [
+"img/cores/thclothes/spectrum__black-white.jpg",
+"#14141c"
+],
+"Eclipse Blue_White": [
+"img/cores/thclothes/spectrum__eclipse-blue-white.jpg",
+"#0c1441"
+],
+"Grey Melange_White": [
+"img/cores/thclothes/spectrum__grey-melange-white.jpg",
+"#bebfc4"
+],
+"Red_White": [
+"img/cores/thclothes/spectrum__red-white.jpg",
+"#c30b08"
+],
+"Royal Blue_White": [
+"img/cores/thclothes/spectrum__royal-blue-white.jpg",
+"#00316b"
+],
+"White_Black": [
+"img/cores/thclothes/spectrum__white-black.jpg",
+"#e1b2b5"
+]
+},
+"Spectrum Women": {
+"Black_White": [
+"img/cores/thclothes/spectrum-women__black-white.jpg",
+"#141414"
+],
+"Eclipse Blue_White": [
+"img/cores/thclothes/spectrum-women__eclipse-blue-white.jpg",
+"#0d1436"
+],
+"Grey Melange_White": [
+"img/cores/thclothes/spectrum-women__grey-melange-white.jpg",
+"#b4b1b8"
+],
+"Red_White": [
+"img/cores/thclothes/spectrum-women__red-white.jpg",
+"#bb0b08"
+],
+"Royal Blue_White": [
+"img/cores/thclothes/spectrum-women__royal-blue-white.jpg",
+"#01326c"
+],
+"White_Black": [
+"img/cores/thclothes/spectrum-women__white-black.jpg",
+"#d7bcbe"
+]
+},
+"Sprint": {
+"Azul Marinho_C": [
+"img/cores/thclothes/sprint__azul-marinho-c.jpg",
+"#0f1832"
+],
+"Azul Marinho_F": [
+"img/cores/thclothes/sprint__azul-marinho-f.jpg",
+"#0a1129"
+],
+"Azul Marinho_L": [
+"img/cores/thclothes/sprint__azul-marinho-l.jpg",
+"#101831"
+],
+"Black": [
+"img/cores/thclothes/sprint__black.jpg",
+"#0f0e10"
+],
+"Grey Melange": [
+"img/cores/thclothes/sprint__grey-melange.jpg",
+"#ada9a9"
+],
+"White": [
+"img/cores/thclothes/sprint__white.jpg",
+"#e9d0d5"
+]
+},
+"Sprint Kids": {
+"Black": [
+"img/cores/thclothes/sprint-kids__black.jpg",
+"#0b0a0b"
+],
+"Grey Melange": [
+"img/cores/thclothes/sprint-kids__grey-melange.jpg",
+"#b6b0aa"
+],
+"Navy Blue": [
+"img/cores/thclothes/sprint-kids__navy-blue.jpg",
+"#050c22"
+],
+"White": [
+"img/cores/thclothes/sprint-kids__white.jpg",
+"#e6e7ed"
+]
+},
+"Stockholm": {
+"Black": [
+"img/cores/thclothes/stockholm__black.jpg",
+"#242326"
+],
+"Metallic Grey": [
+"img/cores/thclothes/stockholm__metallic-grey.jpg",
+"#56565d"
+],
+"Navy Blue": [
+"img/cores/thclothes/stockholm__navy-blue.jpg",
+"#2e3241"
+],
+"Royal Blue": [
+"img/cores/thclothes/stockholm__royal-blue.jpg",
+"#073b6c"
+]
+},
+"São Gabriel": {
+"Azul marinho_P": [
+"img/cores/thclothes/sao-gabriel__azul-marinho-p.jpg",
+"#0d1432"
+],
+"Azul real_P": [
+"img/cores/thclothes/sao-gabriel__azul-real-p.jpg",
+"#0b316e"
+],
+"Branco_P": [
+"img/cores/thclothes/sao-gabriel__branco-p.jpg",
+"#f26f77"
+],
+"Grey Melange": [
+"img/cores/thclothes/sao-gabriel__grey-melange.jpg",
+"#a7a5ac"
+],
+"Grey Melange_Detail": [
+"img/cores/thclothes/sao-gabriel__grey-melange-detail.jpg",
+"#9a999d"
+],
+"Navy Blue": [
+"img/cores/thclothes/sao-gabriel__navy-blue.jpg",
+"#0e1534"
+],
+"Preto_C": [
+"img/cores/thclothes/sao-gabriel__preto-c.jpg",
+"#090909"
+],
+"Preto_F": [
+"img/cores/thclothes/sao-gabriel__preto-f.jpg",
+"#070707"
+],
+"Preto_L": [
+"img/cores/thclothes/sao-gabriel__preto-l.jpg",
+"#0e0e0e"
+],
+"Preto_P": [
+"img/cores/thclothes/sao-gabriel__preto-p.jpg",
+"#0f1015"
+],
+"Royal Blue": [
+"img/cores/thclothes/sao-gabriel__royal-blue.jpg",
+"#00346e"
+],
+"Vermelho_C": [
+"img/cores/thclothes/sao-gabriel__vermelho-c.jpg",
+"#b21e2e"
+],
+"Vermelho_F": [
+"img/cores/thclothes/sao-gabriel__vermelho-f.jpg",
+"#ae1a2b"
+],
+"Vermelho_L": [
+"img/cores/thclothes/sao-gabriel__vermelho-l.jpg",
+"#b41f2f"
+],
+"Vermelho_P": [
+"img/cores/thclothes/sao-gabriel__vermelho-p.jpg",
+"#b11a2c"
+],
+"White": [
+"img/cores/thclothes/sao-gabriel__white.jpg",
+"#ef7c83"
+]
+},
+"Tallinn": {
+"Black": [
+"img/cores/thclothes/tallinn__black.jpg",
+"#201e21"
+],
+"Grey": [
+"img/cores/thclothes/tallinn__grey.jpg",
+"#8e828a"
+],
+"Sand": [
+"img/cores/thclothes/tallinn__sand.jpg",
+"#e2c295"
+]
+},
+"Tirana": {
+"Black": [
+"img/cores/thclothes/tirana__black.jpg",
+"#1c1a1e"
+],
+"Sunset Orange": [
+"img/cores/thclothes/tirana__sunset-orange.jpg",
+"#f25446"
+],
+"White": [
+"img/cores/thclothes/tirana__white.jpg",
+"#dedcdf"
+]
+},
+"Tokyo": {
+"Black": [
+"img/cores/thclothes/tokyo__black.jpg",
+"#14131a"
+],
+"Burgundy": [
+"img/cores/thclothes/tokyo__burgundy.jpg",
+"#6d2237"
+],
+"Grey": [
+"img/cores/thclothes/tokyo__grey.jpg",
+"#afadae"
+],
+"Sky Blue": [
+"img/cores/thclothes/tokyo__sky-blue.jpg",
+"#becdfa"
+],
+"White": [
+"img/cores/thclothes/tokyo__white.jpg",
+"#e3e3e3"
+]
+},
+"Tokyo Women": {
+"Black": [
+"img/cores/thclothes/tokyo-women__black.jpg",
+"#141215"
+],
+"Burgundy": [
+"img/cores/thclothes/tokyo-women__burgundy.jpg",
+"#6d293c"
+],
+"Grey": [
+"img/cores/thclothes/tokyo-women__grey.jpg",
+"#b9b6b7"
+],
+"Sky Blue": [
+"img/cores/thclothes/tokyo-women__sky-blue.jpg",
+"#c0d0fd"
+],
+"White": [
+"img/cores/thclothes/tokyo-women__white.jpg",
+"#e5e5e5"
+]
+},
+"Tube": {
+"Black": [
+"img/cores/thclothes/tube__black.jpg",
+"#0d0d0d"
+],
+"Candy Blue": [
+"img/cores/thclothes/tube__candy-blue.jpg",
+"#c8eeed"
+],
+"Candy Green": [
+"img/cores/thclothes/tube__candy-green.jpg",
+"#bbe1c8"
+],
+"Candy Pink": [
+"img/cores/thclothes/tube__candy-pink.jpg",
+"#fee6e7"
+],
+"Cyan Blue": [
+"img/cores/thclothes/tube__cyan-blue.jpg",
+"#27a1ce"
+],
+"Magenta": [
+"img/cores/thclothes/tube__magenta.jpg",
+"#df297b"
+],
+"Yellow": [
+"img/cores/thclothes/tube__yellow.jpg",
+"#e6d42b"
+]
+},
+"Vaduz": {
+"Black": [
+"img/cores/thclothes/vaduz__black.jpg",
+"#29272a"
+],
+"Black_Back 2": [
+"img/cores/thclothes/vaduz__black-back-2.jpg",
+"#222123"
+],
+"Black_Side 2": [
+"img/cores/thclothes/vaduz__black-side-2.jpg",
+"#302f31"
+],
+"Grey": [
+"img/cores/thclothes/vaduz__grey.jpg",
+"#9a95a3"
+],
+"Grey_Back 2": [
+"img/cores/thclothes/vaduz__grey-back-2.jpg",
+"#8e7c86"
+],
+"Grey_Side 2": [
+"img/cores/thclothes/vaduz__grey-side-2.jpg",
+"#998d99"
+]
+},
+"Vanguard": {
+"Black": [
+"img/cores/thclothes/vanguard__black.jpg",
+"#101010"
+],
+"Black_Detail": [
+"img/cores/thclothes/vanguard__black-detail.jpg",
+"#0c0c0c"
+],
+"Black_Side 2": [
+"img/cores/thclothes/vanguard__black-side-2.jpg",
+"#202020"
+],
+"Raw": [
+"img/cores/thclothes/vanguard__raw.jpg",
+"#e3d5bf"
+],
+"Raw_Detail": [
+"img/cores/thclothes/vanguard__raw-detail.jpg",
+"#ebdcc7"
+],
+"Raw_Side 2": [
+"img/cores/thclothes/vanguard__raw-side-2.jpg",
+"#e1d3be"
+]
+},
+"Vienna": {
+"Black": [
+"img/cores/thclothes/vienna__black.jpg",
+"#1b161c"
+],
+"Medium Grey": [
+"img/cores/thclothes/vienna__medium-grey.jpg",
+"#7a7982"
+],
+"Navy Blue": [
+"img/cores/thclothes/vienna__navy-blue.jpg",
+"#111834"
+],
+"Red": [
+"img/cores/thclothes/vienna__red.jpg",
+"#e2041a"
+],
+"Royal Blue": [
+"img/cores/thclothes/vienna__royal-blue.jpg",
+"#0057af"
+]
+},
+"Vortex": {
+"Black": [
+"img/cores/thclothes/vortex__black.jpg",
+"#0b090b"
+],
+"Navy Blue": [
+"img/cores/thclothes/vortex__navy-blue.jpg",
+"#11193a"
+],
+"Raw": [
+"img/cores/thclothes/vortex__raw.jpg",
+"#e2d2bb"
+],
+"White": [
+"img/cores/thclothes/vortex__white.jpg",
+"#e5e5e5"
+]
+},
+"Zagreb": {
+"Army": [
+"img/cores/thclothes/zagreb__army.jpg",
+"#6c6453"
+],
+"Black": [
+"img/cores/thclothes/zagreb__black.jpg",
+"#221d21"
+],
+"Forest Green": [
+"img/cores/thclothes/zagreb__forest-green.jpg",
+"#395853"
+],
+"Grey": [
+"img/cores/thclothes/zagreb__grey.jpg",
+"#5f5967"
+],
+"Navy Blue": [
+"img/cores/thclothes/zagreb__navy-blue.jpg",
+"#2a2a43"
+],
+"Pastel Lime": [
+"img/cores/thclothes/zagreb__pastel-lime.jpg",
+"#b0af8e"
+],
+"Petrol Blue": [
+"img/cores/thclothes/zagreb__petrol-blue.jpg",
+"#05639d"
+],
+"Red": [
+"img/cores/thclothes/zagreb__red.jpg",
+"#cf072e"
+],
+"Royal Blue": [
+"img/cores/thclothes/zagreb__royal-blue.jpg",
+"#045fc2"
+]
+},
+"Zagreb Kids": {
+"Black": [
+"img/cores/thclothes/zagreb-kids__black.jpg",
+"#161115"
+],
+"Grey": [
+"img/cores/thclothes/zagreb-kids__grey.jpg",
+"#574f54"
+],
+"Navy Blue": [
+"img/cores/thclothes/zagreb-kids__navy-blue.jpg",
+"#10152a"
+],
+"Pastel Lime": [
+"img/cores/thclothes/zagreb-kids__pastel-lime.jpg",
+"#b8b895"
+],
+"Red": [
+"img/cores/thclothes/zagreb-kids__red.jpg",
+"#a50e26"
+],
+"Royal Blue": [
+"img/cores/thclothes/zagreb-kids__royal-blue.jpg",
+"#045dc0"
+]
+},
+"Zagreb Women": {
+"Army": [
+"img/cores/thclothes/zagreb-women__army.jpg",
+"#665f4e"
+],
+"Black": [
+"img/cores/thclothes/zagreb-women__black.jpg",
+"#231e22"
+],
+"Forest Green": [
+"img/cores/thclothes/zagreb-women__forest-green.jpg",
+"#3a5955"
+],
+"Grey": [
+"img/cores/thclothes/zagreb-women__grey.jpg",
+"#5c5d6a"
+],
+"Navy Blue": [
+"img/cores/thclothes/zagreb-women__navy-blue.jpg",
+"#2b2b44"
+],
+"Pastel Lime": [
+"img/cores/thclothes/zagreb-women__pastel-lime.jpg",
+"#b3b290"
+],
+"Petrol Blue": [
+"img/cores/thclothes/zagreb-women__petrol-blue.jpg",
+"#0466a1"
+],
+"Red": [
+"img/cores/thclothes/zagreb-women__red.jpg",
+"#d4062e"
+],
+"Royal Blue": [
+"img/cores/thclothes/zagreb-women__royal-blue.jpg",
+"#0462c6"
+]
+},
+"Zagreb Work": {
+"Orange Fluo": [
+"img/cores/thclothes/zagreb-work__orange-fluo.jpg",
+"#ec834a"
+],
+"Yellow Fluo": [
+"img/cores/thclothes/zagreb-work__yellow-fluo.jpg",
+"#afd36c"
+]
+},
+"Zenith": {
+"Black": [
+"img/cores/thclothes/zenith__black.jpg",
+"#151316"
+],
+"Black_Red": [
+"img/cores/thclothes/zenith__black-red.jpg",
+"#161417"
+],
+"Dark Grey_Pure Grey": [
+"img/cores/thclothes/zenith__dark-grey-pure-grey.jpg",
+"#3b3a3f"
+],
+"Forest Green": [
+"img/cores/thclothes/zenith__forest-green.jpg",
+"#143e32"
+],
+"Navy Blue": [
+"img/cores/thclothes/zenith__navy-blue.jpg",
+"#0d132d"
+],
+"Navy Blue_White": [
+"img/cores/thclothes/zenith__navy-blue-white.jpg",
+"#0e152f"
+],
+"Orange": [
+"img/cores/thclothes/zenith__orange.jpg",
+"#ee5d0b"
+],
+"Pure Grey": [
+"img/cores/thclothes/zenith__pure-grey.jpg",
+"#aea7a5"
+],
+"Red": [
+"img/cores/thclothes/zenith__red.jpg",
+"#b41023"
+],
+"Royal Blue": [
+"img/cores/thclothes/zenith__royal-blue.jpg",
+"#2e3c79"
+],
+"White": [
+"img/cores/thclothes/zenith__white.jpg",
+"#edc1c5"
+]
+}
+}
